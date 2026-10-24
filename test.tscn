@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cuuj83q1yr21r"]
+
+[ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="1_errlg"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_errlg"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_bl13t"]
+sky_material = SubResource("ProceduralSkyMaterial_errlg")
+
+[sub_resource type="Environment" id="Environment_iyx0m"]
+background_mode = 2
+sky = SubResource("Sky_bl13t")
+glow_enabled = true
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_bhunq"]
+
+[node name="Node3D" type="Node3D" unique_id=703499875]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1680051189]
+environment = SubResource("Environment_iyx0m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=416551928]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("1_errlg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5074588, -1.1920929e-07, -0.46680832)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=748171950]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1940306284]
+shape = SubResource("WorldBoundaryShape3D_bhunq")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=288072699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -1.5)
+use_collision = true
+size = Vector3(12, 1, 22)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=1493752887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0015182, 5.5391235, -7.497864)
+use_collision = true
+size = Vector3(1.5184174, 10.078247, 2.1002197)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=2125234257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8411565, 7.1684017, -4.4573345)
+use_collision = true
+size = Vector3(1.5184174, 10.648987, 2.1002197)
