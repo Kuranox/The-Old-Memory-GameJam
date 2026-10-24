@@ -10,6 +10,9 @@ extends CharacterBody3D
 @onready var animation_player: AnimationPlayer = $nek/Head/eyes/AnimationPlayer
 @onready var label: Label = $Label
 
+@onready var seecast: RayCast3D = $nek/Head/eyes/Camera3D/seecast
+@onready var labelui: Label = $Control/Labelui
+
 var hp = 100
 
 var walking = false
@@ -80,6 +83,16 @@ func _input(event: InputEvent) -> void:
 
 func _physics_process(delta: float) -> void:
 	
+	if seecast.is_colliding():
+		labelui.show()
+		var target = seecast.get_collider()
+		print(target)
+		if Input.is_action_just_pressed("interact"):
+			target.interact()
+	else:
+		labelui.hide()
+		
+	
 	if hp == 0 or hp <= 0:
 		get_tree().reload_current_scene()
 	else:
@@ -97,9 +110,6 @@ func _physics_process(delta: float) -> void:
 	
 	var input_dir := Input.get_vector("left", "right", "forward", "backward")
 	
-
-	print(current_speed)
-
 	if sliding:
 		input_dir != Vector2.ZERO
 		if sprinting == true:
