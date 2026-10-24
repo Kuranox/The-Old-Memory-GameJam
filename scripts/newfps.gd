@@ -126,7 +126,7 @@ func _physics_process(delta: float) -> void:
 		head.position.y = lerp(head.position.y, crouching_depth,delta*lerp_speed)
 		
 		if sliding:
-			if Input.is_action_just_pressed("crouch"):
+			if Input.is_action_just_pressed("crouch") and is_on_floor():
 				sliding = false
 		
 		

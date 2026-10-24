@@ -46,7 +46,7 @@ transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.27
 collision_layer = 8
 
 [node name="keys" parent="." unique_id=1483704341 instance=ExtResource("2_is63p")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8482623, 2.0012136, 0.31440163)
+transform = Transform3D(-0.37676474, 0.25509453, -4.177149e-09, 0, -7.4505793e-09, -0.45499983, -0.25509453, -0.37676468, 6.169486e-09, 5.8482623, 1.5317105, 0.44738305)
 
 [node name="porte (2)" parent="." unique_id=508589186 instance=ExtResource("3_1akys")]
 transform = Transform3D(0.46, 0, 0, 0, 0.46, 0, 0, 0, 0.46, -1.3430295, 0.5000007, 1.2978609)
