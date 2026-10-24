@@ -9,6 +9,10 @@ const JUMP_VELOCITY = 4.5
 const SENSIBILITY = 0.003
 const CROUCH_SPEED = 3.0
 
+var crouch = false
+var run = false
+var walk = false
+
 @onready var head = $Head
 @onready var camera = $Head/Camera3D
 

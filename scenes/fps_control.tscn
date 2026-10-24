@@ -25,7 +25,6 @@ tracks/0/keys = {
 [sub_resource type="Animation" id="Animation_byay5"]
 resource_name = "crouch"
 length = 2.5000000000000004
-loop_mode = 2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -39,10 +38,14 @@ tracks/0/keys = {
 "values": [Vector3(0, 1.9940099, 0), Vector3(0, 1.524, 0)]
 }
 
+[sub_resource type="Animation" id="Animation_veg7n"]
+resource_name = "uncrouch"
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_1xrgl"]
 _data = {
 &"RESET": SubResource("Animation_1xrgl"),
-&"crouch": SubResource("Animation_byay5")
+&"crouch": SubResource("Animation_byay5"),
+&"uncrouch": SubResource("Animation_veg7n")
 }
 
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=1445178525]
@@ -64,4 +67,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9940099, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1083923701]
 libraries/ = SubResource("AnimationLibrary_1xrgl")
-autoplay = &"crouch"
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1075232551]
