@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://caltdtqufjnig"]
+
+[ext_resource type="Script" uid="uid://b2mgy1arq2b5w" path="res://scenes/keysyellow.gd" id="1_8qf63"]
+[ext_resource type="PackedScene" uid="uid://ce6fr6042vqsf" path="res://scenes/cléjaune.tscn" id="2_c7pwn"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4nldw"]
+radius = 0.25150472
+
+[node name="keys" type="Area3D" unique_id=267170937]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_8qf63")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1932891521]
+transform = Transform3D(2.355, 0, 0, 0, 2.355, 0, 0, 0, 2.355, 0, 0, 0)
+shape = SubResource("SphereShape3D_4nldw")
+
+[node name="Cylindre_002" parent="." unique_id=1904441278 instance=ExtResource("2_c7pwn")]
+transform = Transform3D(0.156, 0, 0, 0, -1.8358783e-09, -0.156, 0, 0.042, -6.8189765e-09, 0.030994892, 0.16900635, 0)

@@ -41,6 +41,13 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_grsfo")
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_tdltl"]
+radius = 0.25150472
+
 [node name="Cylindre_002" type="MeshInstance3D" unique_id=1904441278]
 transform = Transform3D(0.6827058, 0, 0, 0, 0, -0.6827058, 0, 0.17723759, 0, -0.5580027, 3.3789928, 0)
 mesh = SubResource("ArrayMesh_fl6gc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1909420270]
+transform = Transform3D(2.355, 0, 0, 0, 2.355, 0, 0, 0, 2.355, 0, 0, 0)
+shape = SubResource("SphereShape3D_tdltl")
