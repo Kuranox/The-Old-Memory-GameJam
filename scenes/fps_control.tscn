@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cr0qghqlo2dr5"]
 
 [ext_resource type="Script" uid="uid://bj373tgjem775" path="res://scripts/newfps.gd" id="1_byay5"]
+[ext_resource type="Texture2D" uid="uid://5lx6jp8uyy27" path="res://assets/pixil-frame-0 (2).png" id="2_1xrgl"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_byay5"]
 
@@ -103,3 +104,16 @@ offset_left = 39.0
 offset_top = 20.0
 offset_right = 79.0
 offset_bottom = 43.0
+
+[node name="Control" type="Control" parent="." unique_id=1167555427]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Control" unique_id=1679517436]
+texture = ExtResource("2_1xrgl")
