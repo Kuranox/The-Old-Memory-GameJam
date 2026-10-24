@@ -21,6 +21,10 @@ var crouching = false
 var free_look = false
 var sliding = false
 
+var key_blue = false
+var key_red = false
+var key_yellow = false
+
 #power
 var double_jump = false
 
