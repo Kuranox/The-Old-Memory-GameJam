@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dce805b82brgs"
+path="res://.godot/imported/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3-919b4e46791fb34f31fb5a729804dfff.mp3str"
+
+[deps]
+
+source_file="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3"
+dest_files=["res://.godot/imported/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3-919b4e46791fb34f31fb5a729804dfff.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

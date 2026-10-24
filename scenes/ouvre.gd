@@ -28,7 +28,9 @@ func interact() -> void:
 			open = false
 			close = true
 	elif character_body_3d.key_blue == false:
-		pass
+		audio_stream_player_3d_3.play()
+		if open == true:
+			audio_stream_player_3d_3.stop()
 		
 		
 		
