@@ -10,6 +10,8 @@ extends CharacterBody3D
 @onready var animation_player: AnimationPlayer = $nek/Head/eyes/AnimationPlayer
 @onready var label: Label = $Label
 
+var hp = 100
+
 var walking = false
 var sprinting = false
 var crouching = false
@@ -78,7 +80,10 @@ func _input(event: InputEvent) -> void:
 
 func _physics_process(delta: float) -> void:
 	
-	
+	if hp == 0 or hp <= 0:
+		get_tree().reload_current_scene()
+	else:
+		pass
 	
 	
 	if current_speed == sprinting_speed:

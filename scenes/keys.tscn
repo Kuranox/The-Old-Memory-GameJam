@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://brg1ii1drgg82"]
+
+[ext_resource type="Script" uid="uid://dxi2h4dqo8mw4" path="res://scripts/interactkeys.gd" id="1_4nldw"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_riqys"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+
+[node name="keys" type="Area3D" unique_id=1483704341]
+script = ExtResource("1_4nldw")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=987630238]
+mesh = SubResource("BoxMesh_riqys")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1932891521]
+shape = SubResource("BoxShape3D_bhunq")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

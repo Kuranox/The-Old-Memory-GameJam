@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bf73yjg5llu0"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(5.8271484, 2, 3.0698242)
+
+[node name="Node3D" type="Area3D" unique_id=1571971585]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1595878476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5864258, 0.5, 1.0349121)
+shape = SubResource("BoxShape3D_bhunq")

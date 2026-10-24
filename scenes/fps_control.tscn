@@ -70,6 +70,8 @@ _data = {
 &"idle": SubResource("Animation_byay5")
 }
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_bhunq"]
+
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=1445178525]
 script = ExtResource("1_byay5")
 
@@ -97,7 +99,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.994, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="nek/Head/eyes" unique_id=1125351166]
 libraries/ = SubResource("AnimationLibrary_1xrgl")
-autoplay = &"idle"
 
 [node name="Label" type="Label" parent="." unique_id=31236471]
 offset_left = 39.0
@@ -117,3 +118,18 @@ grow_vertical = 2
 
 [node name="Sprite2D" type="Sprite2D" parent="Control" unique_id=1679517436]
 texture = ExtResource("2_1xrgl")
+
+[node name="Label" type="Label" parent="Control" unique_id=1278716058]
+visible = false
+layout_mode = 0
+offset_left = -56.0
+offset_top = 30.0
+offset_right = 57.0
+offset_bottom = 53.0
+text = "Interagi avec E"
+
+[node name="Area3D" type="Area3D" parent="." unique_id=111422463]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=21239547]
+transform = Transform3D(2.02, 0, 0, 0, 2.02, 0, 0, 0, 2.02, 0, 1.6091311, 0)
+shape = SubResource("SphereShape3D_bhunq")
