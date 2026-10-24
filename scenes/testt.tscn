@@ -46,5 +46,3 @@ collision_layer = 8
 
 [node name="keys" parent="." unique_id=1483704341 instance=ExtResource("2_is63p")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8482623, 2.0012136, 0.31440163)
-collision_layer = 4
-collision_mask = 4

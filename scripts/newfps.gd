@@ -86,7 +86,6 @@ func _physics_process(delta: float) -> void:
 	if seecast.is_colliding():
 		labelui.show()
 		var target = seecast.get_collider()
-		print(target)
 		if Input.is_action_just_pressed("interact"):
 			target.interact()
 	else:

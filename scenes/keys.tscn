@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://brg1ii1drgg82"]
 
+[ext_resource type="Script" uid="uid://bfwe788n3ma1t" path="res://scenes/keys.gd" id="1_4nldw"]
+
 [sub_resource type="BoxMesh" id="BoxMesh_riqys"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_4nldw"]
@@ -8,6 +10,7 @@ radius = 0.25150472
 [node name="keys" type="Area3D" unique_id=267170937]
 collision_layer = 4
 collision_mask = 4
+script = ExtResource("1_4nldw")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=987630238]
 mesh = SubResource("BoxMesh_riqys")
