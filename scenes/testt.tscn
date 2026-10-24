@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://10kd7bjgehhu"]
 
+[ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="1_ws7pc"]
+
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws7pc"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -30,3 +32,6 @@ size = Vector3(12.605, 1, 12.204)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.56161356, 2.7237413, 7.022238)
 use_collision = true
 size = Vector3(12.605, 1, 12.204)
+
+[node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("1_ws7pc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2750664, 0.2966439, -0.12534046)

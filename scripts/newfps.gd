@@ -2,8 +2,8 @@ extends CharacterBody3D
 
 @onready var nek: Node3D = $nek
 @onready var head: Node3D = $nek/Head 
-@onready var standing_collision: CollisionShape3D = $CollisionShape3D
-@onready var crouching_collision: CollisionShape3D = $CollisionShape3D2
+@onready var standing_collision: CollisionShape3D = $standing_collision
+@onready var crouching_collision: CollisionShape3D = $crouching_collision
 @onready var ray_cast_3d: RayCast3D = $RayCast3D
 @onready var camera_3d: Camera3D = $nek/Head/eyes/Camera3D
 @onready var eyes: Node3D = $nek/Head/eyes
@@ -100,7 +100,7 @@ func _physics_process(delta: float) -> void:
 		if sprinting == true:
 			sprinting = false
 
-	if Input.is_action_pressed("crouch") or sliding and is_on_floor():
+	if Input.is_action_pressed("crouch") or ray_cast_3d.is_colliding() and is_on_floor():
 		standing_collision.disabled = true
 		crouching_collision.disabled = false
 
