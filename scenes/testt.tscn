@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="1_ws7pc"]
 [ext_resource type="PackedScene" uid="uid://brg1ii1drgg82" path="res://scenes/keys.tscn" id="2_is63p"]
+[ext_resource type="PackedScene" uid="uid://11y1lpv5j5w6" path="res://scenes/porte_(2).tscn" id="3_1akys"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws7pc"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -46,3 +47,6 @@ collision_layer = 8
 
 [node name="keys" parent="." unique_id=1483704341 instance=ExtResource("2_is63p")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8482623, 2.0012136, 0.31440163)
+
+[node name="porte (2)" parent="." unique_id=508589186 instance=ExtResource("3_1akys")]
+transform = Transform3D(0.46, 0, 0, 0, 0.46, 0, 0, 0, 0.46, -1.3430295, 0.5000007, 1.2978609)
