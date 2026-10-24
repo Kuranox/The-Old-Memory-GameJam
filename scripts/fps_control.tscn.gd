@@ -3,7 +3,7 @@ extends CharacterBody3D
 @onready var collision_shape_3d_2: CollisionShape3D = $CollisionShape3D2
 
 var speed
-const WALK_SPEED = 5.0
+const WALK_SPEED = 4.0
 const SPRINT_SPEED = 8.0
 const JUMP_VELOCITY = 4.5
 const SENSIBILITY = 0.003
@@ -40,6 +40,9 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+		run = false
+		walk = true
+		crouch = false
 
 	# Handle jump.
 	if Input.is_action_just_pressed("jump") and is_on_floor():
@@ -47,10 +50,16 @@ func _physics_process(delta: float) -> void:
 		
 	if Input.is_action_pressed("sprint"):
 		speed = SPRINT_SPEED
+		run = true
+		walk = false
+		crouch = false
 	else:
 		speed = WALK_SPEED
 	
 	if Input.is_action_pressed("crouch"):
+		run = false
+		walk = false
+		crouch = true
 		speed = CROUCH_SPEED
 		collision_shape_3d.disabled = true
 		collision_shape_3d_2.disabled = false
