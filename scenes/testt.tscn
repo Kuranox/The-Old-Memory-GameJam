@@ -73,4 +73,4 @@ transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -1.146194, 0.5000012, -
 transform = Transform3D(0.885, 0, 0, 0, 0.885, 0, 0, 0, 0.885, -1.1779605, 0.50000095, -1.6547601)
 
 [node name="porte (2)2" parent="." unique_id=1072010899 instance=ExtResource("9_qk75m")]
-transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -1.3196189, 0.5127542, 2.539517)
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -1.3196189, 0.5127542, 1.3482943)

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://b7ijsj4c1cwju" path="res://scripts/portegris.gd" id="1_4ct28"]
 [ext_resource type="AudioStream" uid="uid://cka2jbpit15lm" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884.mp3" id="2_6c41t"]
 [ext_resource type="AudioStream" uid="uid://b0ej46x2tysrx" path="res://assets/soundreality-opening-door-411632.mp3" id="3_d3n67"]
-[ext_resource type="AudioStream" uid="uid://dce805b82brgs" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3" id="4_bpo1k"]
+[ext_resource type="AudioStream" uid="uid://jkpymyrbooq5" path="res://assets/dragon-studio-close-door-382723.mp3" id="4_4ct28"]
 [ext_resource type="PackedScene" uid="uid://byjkcl1obdcaf" path="res://assets/porte sans sérure.glb" id="5_ktgkx"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
@@ -67,23 +67,23 @@ collision_mask = 0
 script = ExtResource("1_4ct28")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=342776724]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20532227, 2.5029602, -1.0435288)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20532227, 2.5029602, 0.91202116)
 shape = SubResource("BoxShape3D_bhunq")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=188820000]
 libraries/ = SubResource("AnimationLibrary_p86da")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1056887809]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, 1.6390979)
 stream = ExtResource("2_6c41t")
 
 [node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=1349444126]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, 1.6390979)
 stream = ExtResource("3_d3n67")
 
 [node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="." unique_id=1617856886]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
-stream = ExtResource("4_bpo1k")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, 1.6390979)
+stream = ExtResource("4_4ct28")
 
 [node name="porte sans sérure" parent="." unique_id=2048262146 instance=ExtResource("5_ktgkx")]
-transform = Transform3D(0.61, 0, 1.0665579e-07, 0, 0.61, 0, -1.0665579e-07, 0, 0.61, 0.28384507, 0, -1.0616313)
+transform = Transform3D(0.61, 0, 1.0665579e-07, 0, 0.61, 0, -1.0665579e-07, 0, 0.61, 0.36544573, 0, 0.9784211)
