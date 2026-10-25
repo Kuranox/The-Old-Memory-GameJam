@@ -289,8 +289,8 @@ spot_attenuation = 1.56
 spot_angle = 83.93
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1058459583]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.819777, -19.081104, -22.3338)
-size = Vector3(2.7788696, 1.2338257, 2.5944214)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.819777, -30.557775, -22.3338)
+size = Vector3(2.7788696, 0.16586304, 2.5944214)
 material = SubResource("StandardMaterial3D_bhunq")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

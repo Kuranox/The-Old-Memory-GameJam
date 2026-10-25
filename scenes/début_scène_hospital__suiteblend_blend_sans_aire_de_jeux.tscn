@@ -6798,16 +6798,48 @@ mesh = SubResource("ArrayMesh_0knld")
 transform = Transform3D(-1.2833562, -1.6292068e-07, 0, 2.0908527e-07, -1, 0, 0, 0, 1.2867213, 34.629765, -50.88195, -70.51909)
 mesh = SubResource("ArrayMesh_du1ub")
 
+[node name="Cylindre_082" type="MeshInstance3D" parent="." unique_id=727199745]
+transform = Transform3D(-1.2833562, -1.6292068e-07, 0, 2.0908527e-07, -1, 0, 0, 0, 1.2867213, 34.629765, -70.62525, -70.51909)
+mesh = SubResource("ArrayMesh_du1ub")
+
 [node name="Cylindre_078" type="MeshInstance3D" parent="." unique_id=131170472]
 transform = Transform3D(1.2833562, 7.5497915e-08, 0, -9.6890716e-08, 1, 0, 0, 0, 1.2867213, 29.283392, -52.1855, -78.66924)
+mesh = SubResource("ArrayMesh_gw4fe")
+
+[node name="Cylindre_084" type="MeshInstance3D" parent="." unique_id=59466553]
+transform = Transform3D(1.2833562, 7.5497915e-08, 0, -9.6890716e-08, 1, 0, 0, 0, 1.2867213, 29.283392, -71.79692, -78.66924)
 mesh = SubResource("ArrayMesh_gw4fe")
 
 [node name="Cylindre_079" type="MeshInstance3D" parent="." unique_id=787864421]
 transform = Transform3D(0, -4.371139e-08, -1.3786964, 0, -1, 6.026474e-08, -1.5324663, 0, 0, 36.808556, -51.37832, -71.47374)
 mesh = SubResource("ArrayMesh_hkuxt")
 
+[node name="Cylindre_083" type="MeshInstance3D" parent="." unique_id=306134159]
+transform = Transform3D(0, -4.371139e-08, -1.3786964, 0, -1, 6.026474e-08, -1.5324663, 0, 0, 36.808556, -71.930214, -71.47374)
+mesh = SubResource("ArrayMesh_hkuxt")
+
 [node name="Cylindre_080" type="MeshInstance3D" parent="." unique_id=1559546208]
 transform = Transform3D(0, 2.9802322e-08, 1.349277, 0, 0.9999999, -1.1920929e-07, -1.6226106, 0, 0, 26.733183, -53.170227, -71.036705)
+mesh = SubResource("ArrayMesh_0knld")
+
+[node name="Cylindre_081" type="MeshInstance3D" parent="." unique_id=2146296556]
+transform = Transform3D(0, 2.9802322e-08, 1.349277, 0, 0.9999999, -1.1920929e-07, -1.6226106, 0, 0, 26.733183, -72.326996, -71.036705)
+mesh = SubResource("ArrayMesh_0knld")
+
+[node name="Cylindre_085" type="MeshInstance3D" parent="." unique_id=1552603390]
+transform = Transform3D(-1.2833562, -1.6292068e-07, 0, 2.0908527e-07, -1, 0, 0, 0, 1.2867213, 34.629765, -89.36501, -70.51909)
+mesh = SubResource("ArrayMesh_du1ub")
+
+[node name="Cylindre_086" type="MeshInstance3D" parent="." unique_id=1013042491]
+transform = Transform3D(1.2833562, 7.5497915e-08, 0, -9.6890716e-08, 1, 0, 0, 0, 1.2867213, 29.283392, -90.53668, -78.66924)
+mesh = SubResource("ArrayMesh_gw4fe")
+
+[node name="Cylindre_087" type="MeshInstance3D" parent="." unique_id=1342455913]
+transform = Transform3D(0, -4.371139e-08, -1.3786964, 0, -1, 6.026474e-08, -1.5324663, 0, 0, 36.808556, -90.669975, -71.47374)
+mesh = SubResource("ArrayMesh_hkuxt")
+
+[node name="Cylindre_088" type="MeshInstance3D" parent="." unique_id=1593959748]
+transform = Transform3D(0, 2.9802322e-08, 1.349277, 0, 0.9999999, -1.1920929e-07, -1.6226106, 0, 0, 26.733183, -91.06676, -71.036705)
 mesh = SubResource("ArrayMesh_0knld")
 
 [node name="Cylindre_047" type="MeshInstance3D" parent="." unique_id=385637056]
