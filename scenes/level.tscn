@@ -20,6 +20,8 @@ sky_material = SubResource("ProceduralSkyMaterial_w7c3h")
 [sub_resource type="Environment" id="Environment_mx8sn"]
 background_mode = 2
 sky = SubResource("Sky_w8frs")
+ambient_light_sky_contribution = 0.13
+ambient_light_energy = 0.0
 glow_enabled = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
@@ -72,6 +74,7 @@ environment = SubResource("Environment_mx8sn")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=224945046]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_energy = 0.0
 shadow_enabled = true
 
 [node name="Début scène hospital_ suiteblend_blend Sans aire de jeux" parent="." unique_id=1310920906 instance=ExtResource("1_2q6dc")]
@@ -127,6 +130,160 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=990409268]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, 3.7160032)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D13" type="SpotLight3D" parent="." unique_id=2124712945]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, 10.22912)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D14" type="SpotLight3D" parent="." unique_id=155647135]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, 16.308683)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=29545848]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -2.2618344)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=1688427162]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -8.325626)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=1596415763]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -14.928069)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=1697152081]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -20.742138)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="." unique_id=269509470]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -26.987766)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="." unique_id=1619300971]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, -21.7406)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="." unique_id=749029082]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, -16.414892)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=2102894015]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, 12.463406)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="." unique_id=101941291]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, 6.759663)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="." unique_id=142121891]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.0355377, 4.0505757, -8.762419)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
+
+[node name="SpotLight3D12" type="SpotLight3D" parent="." unique_id=698720978]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.0355377, 4.0505757, -3.5739856)
+light_energy = 4.961
+light_volumetric_fog_energy = 0.0
+light_specular = 6.678
+light_bake_mode = 1
+shadow_enabled = true
+spot_range = 6.804
+spot_attenuation = 1.56
+spot_angle = 83.93
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_shape_entered" from="Area3D" to="Area3D" method="_on_body_shape_entered"]

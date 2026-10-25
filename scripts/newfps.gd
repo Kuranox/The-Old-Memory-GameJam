@@ -90,10 +90,6 @@ func _input(event: InputEvent) -> void:
 
 
 func _physics_process(delta: float) -> void:
-
-	print(current_speed)
-	
-	
 	if seecast.is_colliding():
 		labelui.show()
 		var target = seecast.get_collider()
