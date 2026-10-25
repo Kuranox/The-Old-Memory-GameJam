@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://clim6iaaoty8k"]
 
 [ext_resource type="AudioStream" uid="uid://cka2jbpit15lm" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884.mp3" id="1_0mhu1"]
+[ext_resource type="Script" uid="uid://cnsbpd60vpmb1" path="res://scripts/portes_rouge.gd" id="1_m2154"]
 [ext_resource type="AudioStream" uid="uid://b0ej46x2tysrx" path="res://assets/soundreality-opening-door-411632.mp3" id="2_m2154"]
 [ext_resource type="AudioStream" uid="uid://dce805b82brgs" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3" id="3_okemy"]
 
@@ -265,6 +266,7 @@ _data = {
 }
 
 [node name="Portes sérure" type="Node3D" unique_id=1809210993]
+script = ExtResource("1_m2154")
 
 [node name="Cube" type="MeshInstance3D" parent="." unique_id=786857279]
 transform = Transform3D(0.07356175, 0, 0, 0, 1.155368, 0, 0, 0, 0.5881226, 0, 1.2242837, -0.6040015)

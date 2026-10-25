@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://rl8pgy6y3ls1"]
 
 [ext_resource type="AudioStream" uid="uid://cka2jbpit15lm" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884.mp3" id="1_3dfto"]
+[ext_resource type="Script" uid="uid://4js23enko4sx" path="res://scripts/portes_jaune.gd" id="1_wrci0"]
 [ext_resource type="AudioStream" uid="uid://b0ej46x2tysrx" path="res://assets/soundreality-opening-door-411632.mp3" id="2_wrci0"]
 [ext_resource type="AudioStream" uid="uid://dce805b82brgs" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3" id="3_205g8"]
 
@@ -348,46 +349,47 @@ _data = {
 }
 
 [node name="Portes sérure" type="Node3D" unique_id=1809210993]
+script = ExtResource("1_wrci0")
 
 [node name="Cube_001" type="MeshInstance3D" parent="." unique_id=39185152]
-transform = Transform3D(0.10966993, 0, 0, 0, 1.2234793, 0, 0, 0, 0.64695865, 0, 1.2325978, 0)
+transform = Transform3D(0.10966993, 0, 0, 0, 1.2234793, 0, 0, 0, 0.64695865, 0, 1.2325978, 0.6631213)
 mesh = SubResource("ArrayMesh_136tj")
 
 [node name="Cylindre_002" type="MeshInstance3D" parent="." unique_id=1366880930]
-transform = Transform3D(0, 0.04359725, 0, -0.030432014, 0, 0, 0, 0, 0.028876167, 0.124537945, 1.161513, 0.51186585)
+transform = Transform3D(0, 0.04359725, 0, -0.030432014, 0, 0, 0, 0, 0.028876167, 0.124537945, 1.161513, 1.1749871)
 mesh = SubResource("ArrayMesh_qrbbv")
 
 [node name="Cylindre_003" type="MeshInstance3D" parent="." unique_id=100166146]
-transform = Transform3D(0, 0.009043278, 0, -0.04005494, 0, 0, 0, 0, 0.038007118, 0.1191729, 1.0376939, 0.48537278)
+transform = Transform3D(0, 0.009043278, 0, -0.04005494, 0, 0, 0, 0, 0.038007118, 0.1191729, 1.0376939, 1.148494)
 mesh = SubResource("ArrayMesh_p55cg")
 
 [node name="Sphère_001" type="MeshInstance3D" parent="." unique_id=426357914]
-transform = Transform3D(0.06542154, 0, 0, 0, 0.06894645, 0, 0, 0, 0.06542154, 0.20509201, 1.159859, 0.48988008)
+transform = Transform3D(0.06542154, 0, 0, 0, 0.06894645, 0, 0, 0, 0.06542154, 0.20509201, 1.159859, 1.1530013)
 mesh = SubResource("ArrayMesh_sw1wx")
 
 [node name="Cylindre_004" type="MeshInstance3D" parent="." unique_id=214402074]
-transform = Transform3D(0, -0.04359725, 2.5244347e-09, -0.030432012, 0, 0, 0, -3.8113925e-09, -0.028876167, -0.13480683, 1.161513, 0.4795466)
+transform = Transform3D(0, -0.04359725, 2.5244347e-09, -0.030432012, 0, 0, 0, -3.8113925e-09, -0.028876167, -0.13480683, 1.161513, 1.1426679)
 mesh = SubResource("ArrayMesh_qrbbv")
 
 [node name="Cylindre_005" type="MeshInstance3D" parent="." unique_id=305749568]
-transform = Transform3D(0, -0.009043278, 3.3226877e-09, -0.04005494, 0, 0, 0, -7.905885e-10, -0.038007118, -0.12944178, 1.0376939, 0.5060397)
+transform = Transform3D(0, -0.009043278, 3.3226877e-09, -0.04005494, 0, 0, 0, -7.905885e-10, -0.038007118, -0.12944178, 1.0376939, 1.169161)
 mesh = SubResource("ArrayMesh_p55cg")
 
 [node name="Sphère_002" type="MeshInstance3D" parent="." unique_id=255737829]
-transform = Transform3D(-0.06542154, 0, 5.7193326e-09, 0, 0.06894645, 0, -5.7193326e-09, 0, -0.06542154, -0.2153609, 1.159859, 0.5015324)
+transform = Transform3D(-0.06542154, 0, 5.7193326e-09, 0, 0.06894645, 0, -5.7193326e-09, 0, -0.06542154, -0.2153609, 1.159859, 1.1646537)
 mesh = SubResource("ArrayMesh_sw1wx")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2027985760]
 libraries/ = SubResource("AnimationLibrary_bmo4w")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=924298941]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.1243117)
 stream = ExtResource("1_3dfto")
 
 [node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=1996362960]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.1243117)
 stream = ExtResource("2_wrci0")
 
 [node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="." unique_id=571485711]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.1243117)
 stream = ExtResource("3_205g8")
