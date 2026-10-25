@@ -1,5 +1,9 @@
 [gd_scene format=4 uid="uid://clim6iaaoty8k"]
 
+[ext_resource type="AudioStream" uid="uid://cka2jbpit15lm" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884.mp3" id="1_0mhu1"]
+[ext_resource type="AudioStream" uid="uid://b0ej46x2tysrx" path="res://assets/soundreality-opening-door-411632.mp3" id="2_m2154"]
+[ext_resource type="AudioStream" uid="uid://dce805b82brgs" path="res://assets/freesound_community-mortice-door-lock-being-locked-and-unlocked-95884 (1).mp3" id="3_okemy"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yqgi5"]
 resource_name = "Matériau"
 cull_mode = 2
@@ -208,6 +212,58 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_n1b14")
 
+[sub_resource type="Animation" id="Animation_p86da"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_y64p5"]
+resource_name = "ferme"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.59460354, 0.59460354),
+"update": 0,
+"values": [Vector3(0, 1.5707964, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_druc7"]
+resource_name = "ouvre"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.59460354, 0.59460354),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 1.5707964, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3sl7r"]
+_data = {
+&"RESET": SubResource("Animation_p86da"),
+&"ferme": SubResource("Animation_y64p5"),
+&"ouvre": SubResource("Animation_druc7")
+}
+
 [node name="Portes sérure" type="Node3D" unique_id=1809210993]
 
 [node name="Cube" type="MeshInstance3D" parent="." unique_id=786857279]
@@ -245,3 +301,18 @@ mesh = SubResource("ArrayMesh_jn02v")
 [node name="Sphère2" type="MeshInstance3D" parent="." unique_id=792179035]
 transform = Transform3D(-0.06542154, 0, 5.7193326e-09, 0, 0.06542154, 0, -5.7193326e-09, 0, -0.06542154, -0.15378034, 1.1592484, -0.13306808)
 mesh = SubResource("ArrayMesh_jn02v")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=746821643]
+libraries/ = SubResource("AnimationLibrary_3sl7r")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1720845055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+stream = ExtResource("1_0mhu1")
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=1134776442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+stream = ExtResource("2_m2154")
+
+[node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="." unique_id=169842111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.7874329)
+stream = ExtResource("3_okemy")
