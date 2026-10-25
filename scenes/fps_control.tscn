@@ -130,3 +130,12 @@ offset_top = 30.0
 offset_right = 57.0
 offset_bottom = 53.0
 text = "Interagi avec E"
+
+[node name="Labelui2" type="Label" parent="Control" unique_id=1962896040]
+visible = false
+layout_mode = 0
+offset_left = -99.0
+offset_top = 208.0
+offset_right = 79.0
+offset_bottom = 231.0
+text = "Accroupi toi avec \"Ctrl\""

@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://brg1ii1drgg82" path="res://scenes/keys.tscn" id="5_ppgk2"]
 [ext_resource type="PackedScene" uid="uid://11y1lpv5j5w6" path="res://scenes/porte_(2).tscn" id="6_2r41h"]
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="7_klq6b"]
+[ext_resource type="Script" uid="uid://b33kmtusbgsm6" path="res://scenes/change.gd" id="8_b121j"]
+[ext_resource type="Script" uid="uid://nvrq0ooor6ak" path="res://scenes/tuto.gd" id="9_8c41q"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -19,6 +21,12 @@ sky_material = SubResource("ProceduralSkyMaterial_w7c3h")
 background_mode = 2
 sky = SubResource("Sky_w8frs")
 glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(1.8882523, 1, 1.53125)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_riqys"]
+size = Vector3(5.189575, 2.978424, 1)
 
 [node name="Node3D" type="Node3D" unique_id=1704923300]
 
@@ -34,9 +42,10 @@ transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, -0.7578083, 1.192
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_w7c3h")]
 transform = Transform3D(1.185, 0, 0, 0, 1.185, 0, 0, 0, 1.185, -8.076742, 0.42005217, 12.305722)
+collision_layer = 8
 
 [node name="Portes sérure" parent="." unique_id=231007691 instance=ExtResource("3_mx8sn")]
-transform = Transform3D(1.355, 0, 0, 0, 1.355, 0, 0, 0, 1.355, -4.4202127, 0.15249991, -22.95833)
+transform = Transform3D(1.255, 0, 0, 0, 1.255, 0, 0, 0, 1.255, -4.2503724, 0.15249991, -22.984015)
 
 [node name="porte (2)" parent="." unique_id=508589186 instance=ExtResource("4_ppgk2")]
 transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.16525257, 6.0362673)
@@ -48,7 +57,26 @@ transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.165
 transform = Transform3D(-0.34039232, -0.3593857, -1.5709249e-08, 0, -2.1637137e-08, 0.495, -0.3593857, 0.34039232, 1.487902e-08, -8.798765, 0.13732213, -7.01282)
 
 [node name="porte (2)2" parent="." unique_id=431463363 instance=ExtResource("6_2r41h")]
-transform = Transform3D(0.625, 0, 0, 0, 0.625, 0, 0, 0, 0.625, -4.188422, 0.15250039, -2.510894)
+transform = Transform3D(0.625, 0, 0, 0, 0.625, 0, 0, 0, 0.625, -4.2435327, 0.15250039, -2.5015569)
 
 [node name="keys2" parent="." unique_id=1506516732 instance=ExtResource("7_klq6b")]
 transform = Transform3D(-2.9068074e-08, 0.665, -2.9068074e-08, 0, -2.9068074e-08, -0.665, -0.665, -2.9068074e-08, 1.2706059e-15, 0.19250178, 0.7862191, -3.7764227)
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1481580689]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.894284, -13.085594, -21.922094)
+script = ExtResource("8_b121j")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=412431873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.096271515, 0, -0.41210938)
+shape = SubResource("BoxShape3D_bhunq")
+
+[node name="Area3D2" type="Area3D" parent="." unique_id=1249508053]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5696073, 1.0726483, -3.6915858)
+script = ExtResource("9_8c41q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=1809709855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22686768, 0.87359524, 0)
+shape = SubResource("BoxShape3D_riqys")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
+[connection signal="body_entered" from="Area3D2" to="Area3D" method="_on_area_3d_2_body_entered"]

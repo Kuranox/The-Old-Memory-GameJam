@@ -13,6 +13,9 @@ extends CharacterBody3D
 @onready var seecast: RayCast3D = $nek/Head/eyes/Camera3D/seecast
 @onready var labelui: Label = $Control/Labelui
 
+var rerun = 70
+var stamina = 100
+
 var hp = 100
 
 var walking = false
@@ -44,7 +47,7 @@ var head_bobbing_current_intensity = 0.0
 var current_speed = 0.0
 
 const walking_speed = 5.0
-const sprinting_speed = 7.0
+const sprinting_speed = 70.0
 const crouching_speed = 2.0
 const sprinting_crouch_speed = 2.8
 
@@ -87,6 +90,9 @@ func _input(event: InputEvent) -> void:
 
 
 func _physics_process(delta: float) -> void:
+
+	print(stamina)
+	
 	
 	if seecast.is_colliding():
 		labelui.show()
@@ -153,13 +159,20 @@ func _physics_process(delta: float) -> void:
 		sliding = false
 	
 	if Input.is_action_pressed("sprint") and is_on_floor():
-		current_speed = sprinting_speed
-		if sprinting == true and current_speed == 8.0 or current_speed >= 8.0:
-			current_speed = 8.0
-			
+		if stamina == 100 or stamina >= 3:
+			sprinting = true
+			if sprinting == true:
+				stamina -= 0.9
+				current_speed = sprinting_speed
+		if stamina == 3 or stamina <= 3:
+			current_speed = walking_speed
+	else:
+		sprinting = false
+		stamina += 0.9
+		if stamina >= 100:
+			stamina = 100
 	if crouching:
 		current_speed = crouching_speed
-
 		walking = false
 		sprinting = true
 		crouching = false
