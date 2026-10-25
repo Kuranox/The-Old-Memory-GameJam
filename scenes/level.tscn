@@ -78,7 +78,7 @@ shadow_enabled = true
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, -0.7578083, 1.1920929e-07, 0.47028446)
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_w7c3h")]
-transform = Transform3D(1.185, 0, 0, 0, 1.185, 0, 0, 0, 1.185, -8.076742, 0.42005217, 12.305722)
+transform = Transform3D(0.5547827, 0, -1.0471108, 0, 1.185, 0, 1.0471108, 0, 0.5547827, -15.799314, -0.08128321, 9.773574)
 collision_layer = 8
 
 [node name="Portes sérure" parent="." unique_id=231007691 instance=ExtResource("3_mx8sn")]
