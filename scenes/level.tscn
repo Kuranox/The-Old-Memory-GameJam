@@ -2,6 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://52ym1uxxau7h" path="res://scenes/début_scène_hospital__suiteblend_blend_sans_aire_de_jeux.tscn" id="1_2q6dc"]
 [ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="2_w7c3h"]
+[ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="3_mx8sn"]
+[ext_resource type="PackedScene" uid="uid://di8l7sfko38il" path="res://portegris.tscn" id="4_ppgk2"]
+[ext_resource type="PackedScene" uid="uid://brg1ii1drgg82" path="res://scenes/keys.tscn" id="5_ppgk2"]
+[ext_resource type="PackedScene" uid="uid://11y1lpv5j5w6" path="res://scenes/porte_(2).tscn" id="6_2r41h"]
+[ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="7_klq6b"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -28,4 +33,22 @@ shadow_enabled = true
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, -0.7578083, 1.1920929e-07, 0.47028446)
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_w7c3h")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.076742, 0.42005217, 12.305722)
+transform = Transform3D(1.185, 0, 0, 0, 1.185, 0, 0, 0, 1.185, -8.076742, 0.42005217, 12.305722)
+
+[node name="Portes sérure" parent="." unique_id=231007691 instance=ExtResource("3_mx8sn")]
+transform = Transform3D(1.355, 0, 0, 0, 1.355, 0, 0, 0, 1.355, -4.4202127, 0.15249991, -22.95833)
+
+[node name="porte (2)" parent="." unique_id=508589186 instance=ExtResource("4_ppgk2")]
+transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.16525257, 6.0362673)
+
+[node name="porte (2)3" parent="." unique_id=318145005 instance=ExtResource("4_ppgk2")]
+transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.16525257, -23.208305)
+
+[node name="keys" parent="." unique_id=267170937 instance=ExtResource("5_ppgk2")]
+transform = Transform3D(-0.34039232, -0.3593857, -1.5709249e-08, 0, -2.1637137e-08, 0.495, -0.3593857, 0.34039232, 1.487902e-08, -8.798765, 0.13732213, -7.01282)
+
+[node name="porte (2)2" parent="." unique_id=431463363 instance=ExtResource("6_2r41h")]
+transform = Transform3D(0.625, 0, 0, 0, 0.625, 0, 0, 0, 0.625, -4.188422, 0.15250039, -2.510894)
+
+[node name="keys2" parent="." unique_id=1506516732 instance=ExtResource("7_klq6b")]
+transform = Transform3D(-2.9068074e-08, 0.665, -2.9068074e-08, 0, -2.9068074e-08, -0.665, -0.665, -2.9068074e-08, 1.2706059e-15, 0.19250178, 0.7862191, -3.7764227)
