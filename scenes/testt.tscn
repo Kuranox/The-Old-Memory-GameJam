@@ -7,6 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="5_j12an"]
 [ext_resource type="PackedScene" uid="uid://caltdtqufjnig" path="res://scenes/keysyellow.tscn" id="6_1nkx2"]
 [ext_resource type="PackedScene" uid="uid://rl8pgy6y3ls1" path="res://portes_jaune.tscn" id="7_xhqtv"]
+[ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="8_qk75m"]
+[ext_resource type="PackedScene" uid="uid://di8l7sfko38il" path="res://portegris.tscn" id="9_qk75m"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws7pc"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -53,7 +55,7 @@ collision_layer = 8
 transform = Transform3D(-0.37676474, 0.25509453, -4.177149e-09, 0, -7.4505793e-09, -0.45499983, -0.25509453, -0.37676468, 6.169486e-09, 5.8482623, 1.5317105, 0.44738305)
 
 [node name="porte (2)" parent="." unique_id=508589186 instance=ExtResource("3_1akys")]
-transform = Transform3D(0.46, 0, 0, 0, 0.46, 0, 0, 0, 0.46, -1.3430295, 0.5000007, 1.2978609)
+transform = Transform3D(0.46, 0, 0, 0, 0.46, 0, 0, 0, 0.46, -1.3430295, 0.5000007, 0.9873364)
 
 [node name="asset hopital" parent="." unique_id=367051404 instance=ExtResource("4_few60")]
 transform = Transform3D(0.19, 0, 0, 0, 0.19, 0, 0, 0, 0.19, 4.7121286, 0.50000095, -0.57213306)
@@ -65,4 +67,10 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 5.88
 transform = Transform3D(0.345, 0, 0, 0, -1.508043e-08, 0.345, 0, -0.345, -1.508043e-08, 7.1013517, 0.56774104, -2.65554)
 
 [node name="Portes sérure" parent="." unique_id=1809210993 instance=ExtResource("7_xhqtv")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4103184, 0.5000012, -3.003212)
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -1.146194, 0.5000012, -3.3432584)
+
+[node name="Portes sérure2" parent="." unique_id=231007691 instance=ExtResource("8_qk75m")]
+transform = Transform3D(0.885, 0, 0, 0, 0.885, 0, 0, 0, 0.885, -1.1779605, 0.50000095, -1.6547601)
+
+[node name="porte (2)2" parent="." unique_id=1072010899 instance=ExtResource("9_qk75m")]
+transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -1.3196189, 0.5127542, 2.539517)
