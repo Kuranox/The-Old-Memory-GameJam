@@ -43,7 +43,7 @@ var head_bobbing_current_intensity = 0.0
 var current_speed = 0.0
 
 const walking_speed = 5.0
-const sprinting_speed = 8.0
+const sprinting_speed = 7.0
 const crouching_speed = 2.0
 const sprinting_crouch_speed = 2.8
 
@@ -86,6 +86,9 @@ func _input(event: InputEvent) -> void:
 
 
 func _physics_process(delta: float) -> void:
+	
+	
+	print(current_speed)
 	
 	if seecast.is_colliding():
 		labelui.show()
@@ -152,12 +155,12 @@ func _physics_process(delta: float) -> void:
 		sliding = false
 	
 	if Input.is_action_pressed("sprint") and is_on_floor():
-		current_speed += 0.8
+		current_speed = sprinting_speed
 		if sprinting == true and current_speed == 8.0 or current_speed >= 8.0:
 			current_speed = 8.0
 			
-		if crouching:
-			current_speed = crouching_speed
+	if crouching:
+		current_speed = crouching_speed
 
 		walking = false
 		sprinting = true
