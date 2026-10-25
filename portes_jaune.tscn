@@ -348,7 +348,10 @@ _data = {
 &"ouvre": SubResource("Animation_druc7")
 }
 
-[node name="Portes sérure" type="Node3D" unique_id=1809210993]
+[sub_resource type="BoxShape3D" id="BoxShape3D_wrci0"]
+size = Vector3(0.36071777, 2.5171204, 1.5863037)
+
+[node name="Portes sérure" type="StaticBody3D" unique_id=1670902495]
 script = ExtResource("1_wrci0")
 
 [node name="Cube_001" type="MeshInstance3D" parent="." unique_id=39185152]
@@ -393,3 +396,7 @@ stream = ExtResource("2_wrci0")
 [node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="." unique_id=571485711]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3690002, -1.1243117)
 stream = ExtResource("3_205g8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=726795972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0014038086, 1.3547516, 0.69501686)
+shape = SubResource("BoxShape3D_wrci0")
