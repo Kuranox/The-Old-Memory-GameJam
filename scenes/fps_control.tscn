@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bj373tgjem775" path="res://scripts/newfps.gd" id="1_byay5"]
 [ext_resource type="Texture2D" uid="uid://5lx6jp8uyy27" path="res://assets/pixil-frame-0 (2).png" id="2_1xrgl"]
+[ext_resource type="AudioStream" uid="uid://8ydp16dpross" path="res://assets/freesound_community-money-pickup-2-89563.mp3" id="3_veg7n"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_byay5"]
 
@@ -158,7 +159,7 @@ offset_left = -56.0
 offset_top = 30.0
 offset_right = 57.0
 offset_bottom = 53.0
-text = "Interagi avec E"
+text = "Intéragis avec E"
 
 [node name="Labelui2" type="Label" parent="Control" unique_id=1962896040]
 visible = false
@@ -176,3 +177,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1998433770]
+stream = ExtResource("3_veg7n")

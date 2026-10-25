@@ -13,6 +13,7 @@ extends CharacterBody3D
 @onready var seecast: RayCast3D = $nek/Head/eyes/Camera3D/seecast
 @onready var labelui: Label = $Control/Labelui
 
+
 var rerun = 70
 var stamina = 100
 
