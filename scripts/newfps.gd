@@ -47,7 +47,7 @@ var head_bobbing_current_intensity = 0.0
 var current_speed = 0.0
 
 const walking_speed = 5.0
-const sprinting_speed = 70.0
+const sprinting_speed = 7.0
 const crouching_speed = 2.0
 const sprinting_crouch_speed = 2.8
 
@@ -166,6 +166,10 @@ func _physics_process(delta: float) -> void:
 				current_speed = sprinting_speed
 		if stamina == 3 or stamina <= 3:
 			current_speed = walking_speed
+		if input_dir == Vector2.ZERO:
+			stamina += 1.8
+			if stamina >= 100:
+				stamina = 100
 	else:
 		sprinting = false
 		stamina += 0.9
