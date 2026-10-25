@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="7_klq6b"]
 [ext_resource type="Script" uid="uid://b33kmtusbgsm6" path="res://scenes/change.gd" id="8_b121j"]
 [ext_resource type="Script" uid="uid://nvrq0ooor6ak" path="res://scenes/tuto.gd" id="9_8c41q"]
+[ext_resource type="Script" uid="uid://bnenagr2t13ud" path="res://scenes/ascenseur.gd" id="10_olg7q"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -69,6 +70,9 @@ _data = {
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhunq"]
 albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_6f8o3"]
+radius = 0.56090254
 
 [node name="Node3D" type="Node3D" unique_id=1704923300]
 
@@ -144,6 +148,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D13" type="SpotLight3D" parent="." unique_id=2124712945]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, 10.22912)
@@ -155,6 +160,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D14" type="SpotLight3D" parent="." unique_id=155647135]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, 16.308683)
@@ -166,6 +172,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=29545848]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -2.2618344)
@@ -177,6 +184,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=1688427162]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -8.325626)
@@ -188,6 +196,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=1596415763]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -14.928069)
@@ -199,6 +208,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=1697152081]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -20.742138)
@@ -210,6 +220,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D6" type="SpotLight3D" parent="." unique_id=269509470]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -6.970048, 4.0505757, -26.987766)
@@ -221,6 +232,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D7" type="SpotLight3D" parent="." unique_id=1619300971]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, -21.7406)
@@ -232,6 +244,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D8" type="SpotLight3D" parent="." unique_id=749029082]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, -16.414892)
@@ -243,6 +256,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=2102894015]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, 12.463406)
@@ -254,6 +268,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D10" type="SpotLight3D" parent="." unique_id=101941291]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -13.951957, 4.0505757, 6.759663)
@@ -265,6 +280,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D11" type="SpotLight3D" parent="." unique_id=142121891]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.0355377, 4.0505757, -8.762419)
@@ -276,6 +292,7 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="SpotLight3D12" type="SpotLight3D" parent="." unique_id=698720978]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.0355377, 4.0505757, -3.5739856)
@@ -287,11 +304,22 @@ shadow_enabled = true
 spot_range = 6.804
 spot_attenuation = 1.56
 spot_angle = 83.93
+spot_angle_attenuation = 4.92457
 
 [node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1058459583]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.819777, -30.557775, -22.3338)
 size = Vector3(2.7788696, 0.16586304, 2.5944214)
 material = SubResource("StandardMaterial3D_bhunq")
+
+[node name="Area3D3" type="Area3D" parent="." unique_id=1023256343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.209765, 1.9582772, 18.488182)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("10_olg7q")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D3" unique_id=1760482707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.31921387)
+shape = SubResource("SphereShape3D_6f8o3")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_shape_entered" from="Area3D" to="Area3D" method="_on_body_shape_entered"]
