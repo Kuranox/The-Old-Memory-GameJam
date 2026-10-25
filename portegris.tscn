@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://byjkcl1obdcaf" path="res://assets/porte sans sérure.glb" id="5_ktgkx"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
-size = Vector3(0.58935547, 4.8135376, 1.9770508)
+size = Vector3(1.0797119, 3.7436829, 1.9770508)
 
 [sub_resource type="Animation" id="Animation_p86da"]
 length = 0.001
@@ -67,7 +67,7 @@ collision_mask = 0
 script = ExtResource("1_4ct28")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=342776724]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20532227, 2.5029602, 0.91202116)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.039855957, 1.9680328, 0.91202116)
 shape = SubResource("BoxShape3D_bhunq")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=188820000]
@@ -87,3 +87,6 @@ stream = ExtResource("4_4ct28")
 
 [node name="porte sans sérure" parent="." unique_id=2048262146 instance=ExtResource("5_ktgkx")]
 transform = Transform3D(0.61, 0, 1.0665579e-07, 0, 0.61, 0, -1.0665579e-07, 0, 0.61, 0.36544573, 0, 0.9784211)
+
+[node name="porte sans sérure2" parent="." unique_id=1944088085 instance=ExtResource("5_ktgkx")]
+transform = Transform3D(-0.61, 0, -1.599837e-07, 1.3986219e-14, -0.61, -5.3327895e-08, -1.599837e-07, -5.3327895e-08, 0.61, -0.42762327, 3.6517262, 0.9999521)

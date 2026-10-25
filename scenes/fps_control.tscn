@@ -34,6 +34,18 @@ tracks/1/keys = {
 "update": 0,
 "values": [Vector3(0, 0, 0)]
 }
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../../ColorRect:color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
 
 [sub_resource type="Animation" id="Animation_byay5"]
 resource_name = "idle"
@@ -64,10 +76,26 @@ tracks/1/keys = {
 "values": [Vector3(0, 0, 0), Vector3(0, 0.005, 0), Vector3(0, 0, 0)]
 }
 
+[sub_resource type="Animation" id="Animation_veg7n"]
+resource_name = "switch"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../../ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_1xrgl"]
 _data = {
 &"RESET": SubResource("Animation_1xrgl"),
-&"idle": SubResource("Animation_byay5")
+&"idle": SubResource("Animation_byay5"),
+&"switch": SubResource("Animation_veg7n")
 }
 
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=1445178525]
@@ -102,6 +130,7 @@ collide_with_areas = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="nek/Head/eyes" unique_id=1125351166]
 libraries/ = SubResource("AnimationLibrary_1xrgl")
+autoplay = &"switch"
 
 [node name="Label" type="Label" parent="." unique_id=31236471]
 offset_left = 39.0
@@ -139,3 +168,11 @@ offset_top = 208.0
 offset_right = 79.0
 offset_bottom = 231.0
 text = "Accroupi toi avec \"Ctrl\""
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1650945513]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

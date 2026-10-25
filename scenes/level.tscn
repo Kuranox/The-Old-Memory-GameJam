@@ -23,10 +23,47 @@ sky = SubResource("Sky_w8frs")
 glow_enabled = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
-size = Vector3(1.8882523, 1, 1.53125)
+size = Vector3(1.8882523, 1, 1.5556641)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_riqys"]
 size = Vector3(5.189575, 2.978424, 1)
+
+[sub_resource type="Animation" id="Animation_olg7q"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_8c41q"]
+resource_name = "switch"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_olg7q"]
+_data = {
+&"RESET": SubResource("Animation_olg7q"),
+&"switch": SubResource("Animation_8c41q")
+}
 
 [node name="Node3D" type="Node3D" unique_id=1704923300]
 
@@ -48,7 +85,7 @@ collision_layer = 8
 transform = Transform3D(1.255, 0, 0, 0, 1.255, 0, 0, 0, 1.255, -4.2503724, 0.15249991, -22.984015)
 
 [node name="porte (2)" parent="." unique_id=508589186 instance=ExtResource("4_ppgk2")]
-transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.16525257, 6.0362673)
+transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.16525257, 5.800522)
 
 [node name="porte (2)3" parent="." unique_id=318145005 instance=ExtResource("4_ppgk2")]
 transform = Transform3D(0.855, 0, 0, 0, 0.855, 0, 0, 0, 0.855, -10.581816, 0.16525257, -23.208305)
@@ -64,19 +101,33 @@ transform = Transform3D(-2.9068074e-08, 0.665, -2.9068074e-08, 0, -2.9068074e-08
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1481580689]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.894284, -13.085594, -21.922094)
+collision_mask = 8
 script = ExtResource("8_b121j")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=412431873]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.096271515, 0, -0.41210938)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.096271515, 0, -0.38916016)
 shape = SubResource("BoxShape3D_bhunq")
 
 [node name="Area3D2" type="Area3D" parent="." unique_id=1249508053]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5696073, 1.0726483, -3.6915858)
+collision_mask = 8
 script = ExtResource("9_8c41q")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=1809709855]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22686768, 0.87359524, 0)
 shape = SubResource("BoxShape3D_riqys")
 
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1813037546]
+libraries/ = SubResource("AnimationLibrary_olg7q")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=537905090]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
+[connection signal="body_shape_entered" from="Area3D" to="Area3D" method="_on_body_shape_entered"]
 [connection signal="body_entered" from="Area3D2" to="Area3D" method="_on_area_3d_2_body_entered"]

@@ -47,7 +47,7 @@ var head_bobbing_current_intensity = 0.0
 var current_speed = 0.0
 
 const walking_speed = 5.0
-const sprinting_speed = 7.0
+const sprinting_speed = 10.0
 const crouching_speed = 2.0
 const sprinting_crouch_speed = 2.8
 
@@ -91,7 +91,7 @@ func _input(event: InputEvent) -> void:
 
 func _physics_process(delta: float) -> void:
 
-	print(stamina)
+	print(current_speed)
 	
 	
 	if seecast.is_colliding():
