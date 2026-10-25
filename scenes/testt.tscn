@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://brg1ii1drgg82" path="res://scenes/keys.tscn" id="2_is63p"]
 [ext_resource type="PackedScene" uid="uid://11y1lpv5j5w6" path="res://scenes/porte_(2).tscn" id="3_1akys"]
 [ext_resource type="PackedScene" uid="uid://cdm68d0v4ahsw" path="res://assets/asset hopital.glb" id="4_few60"]
+[ext_resource type="PackedScene" uid="uid://cghxhag7vxav3" path="res://assets/Portes sérure.glb" id="5_mphj8"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws7pc"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -54,3 +55,6 @@ transform = Transform3D(0.46, 0, 0, 0, 0.46, 0, 0, 0, 0.46, -1.3430295, 0.500000
 
 [node name="asset hopital" parent="." unique_id=367051404 instance=ExtResource("4_few60")]
 transform = Transform3D(0.19, 0, 0, 0, 0.19, 0, 0, 0, 0.19, 4.7121286, 0.50000095, -0.57213306)
+
+[node name="Portes sérure" parent="." unique_id=1809210993 instance=ExtResource("5_mphj8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.265064, 0, -19.171497)
