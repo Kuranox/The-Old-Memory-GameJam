@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dphc404767mc4"
-path.s3tc="res://.godot/imported/Début scène hospital. suiteblend_We are here tto save you.png-da28e423e0f610f24930cedebd9bd48b.s3tc.ctex"
+uid="uid://c3yttqtkkrp2a"
+path.s3tc="res://.godot/imported/Début scène hospital. suiteblend_pool_tiles_height.png-550e1db818ed9f2c1c04e8e3f9364276.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "4e028c5850b8caeceaece6886e2c32a1"
+"md5": "53f5e5d1bf73085f115018ff200a2a88"
 }
 
 [deps]
 
-source_file="res://Début scène hospital. suiteblend_We are here tto save you.png"
-dest_files=["res://.godot/imported/Début scène hospital. suiteblend_We are here tto save you.png-da28e423e0f610f24930cedebd9bd48b.s3tc.ctex"]
+source_file="res://maps/Début scène hospital. suiteblend_pool_tiles_height.png"
+dest_files=["res://.godot/imported/Début scène hospital. suiteblend_pool_tiles_height.png-550e1db818ed9f2c1c04e8e3f9364276.s3tc.ctex"]
 
 [params]
 

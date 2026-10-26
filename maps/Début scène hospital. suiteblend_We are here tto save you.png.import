@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c47crp4pcr7dw"
-path.s3tc="res://.godot/imported/Début scène hospital. suiteblend_image_2026-10-25_151941227@3x.png-e36b969323849944233b894b93e3abdf.s3tc.ctex"
+uid="uid://dphc404767mc4"
+path.s3tc="res://.godot/imported/Début scène hospital. suiteblend_We are here tto save you.png-7f76e0dcb293cdaac0d2d36647b803b5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "8fb25e5408c0f9dbf976bd56d7d380ed"
+"md5": "4e028c5850b8caeceaece6886e2c32a1"
 }
 
 [deps]
 
-source_file="res://Début scène hospital. suiteblend_image_2026-10-25_151941227@3x.png"
-dest_files=["res://.godot/imported/Début scène hospital. suiteblend_image_2026-10-25_151941227@3x.png-e36b969323849944233b894b93e3abdf.s3tc.ctex"]
+source_file="res://maps/Début scène hospital. suiteblend_We are here tto save you.png"
+dest_files=["res://.godot/imported/Début scène hospital. suiteblend_We are here tto save you.png-7f76e0dcb293cdaac0d2d36647b803b5.s3tc.ctex"]
 
 [params]
 

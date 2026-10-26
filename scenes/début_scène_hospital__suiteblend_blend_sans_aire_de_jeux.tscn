@@ -1,10 +1,10 @@
 [gd_scene format=4 uid="uid://52ym1uxxau7h"]
 
-[ext_resource type="Texture2D" uid="uid://dphc404767mc4" path="res://Début scène hospital. suiteblend_We are here tto save you.png" id="1_xwkry"]
-[ext_resource type="Texture2D" uid="uid://c47crp4pcr7dw" path="res://Début scène hospital. suiteblend_image_2026-10-25_151941227@3x.png" id="2_rjiej"]
-[ext_resource type="Texture2D" uid="uid://cx46rg6dpcb5c" path="res://Début scène hospital. suiteblend_brown-wood-textured-background-with-design-space.jpg" id="3_bo65m"]
-[ext_resource type="Texture2D" uid="uid://c3yttqtkkrp2a" path="res://Début scène hospital. suiteblend_pool_tiles_height.png" id="4_4a5f6"]
-[ext_resource type="Texture2D" uid="uid://cdkoej0ocxmib" path="res://Début scène hospital. suiteblend_Capture d'écran 2026-10-25 141039.png" id="5_amkyq"]
+[ext_resource type="Texture2D" uid="uid://dphc404767mc4" path="res://maps/Début scène hospital. suiteblend_We are here tto save you.png" id="1_xwkry"]
+[ext_resource type="Texture2D" uid="uid://c47crp4pcr7dw" path="res://maps/Début scène hospital. suiteblend_image_2026-10-25_151941227@3x.png" id="2_rjiej"]
+[ext_resource type="Texture2D" uid="uid://cx46rg6dpcb5c" path="res://maps/Début scène hospital. suiteblend_brown-wood-textured-background-with-design-space.jpg" id="3_bo65m"]
+[ext_resource type="Texture2D" uid="uid://c3yttqtkkrp2a" path="res://maps/Début scène hospital. suiteblend_pool_tiles_height.png" id="4_4a5f6"]
+[ext_resource type="Texture2D" uid="uid://cdkoej0ocxmib" path="res://maps/Début scène hospital. suiteblend_Capture d'écran 2026-10-25 141039.png" id="5_amkyq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e0jeb"]
 resource_name = "Matériau.012"

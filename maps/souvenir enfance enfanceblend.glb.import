@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dlp20sk8nola0"
-path="res://.godot/imported/Début scène hospital. suiteblend.blend Sans aire de jeux.glb-16309f465bf44827b2d72eb63a18ddbb.scn"
+uid="uid://b35hij6sp6oai"
+path="res://.godot/imported/souvenir enfance enfanceblend.glb-7d90f9d68782cf2591112fd2dcc56fb1.scn"
 
 [deps]
 
-source_file="res://Début scène hospital. suiteblend.blend Sans aire de jeux.glb"
-dest_files=["res://.godot/imported/Début scène hospital. suiteblend.blend Sans aire de jeux.glb-16309f465bf44827b2d72eb63a18ddbb.scn"]
+source_file="res://maps/souvenir enfance enfanceblend.glb"
+dest_files=["res://.godot/imported/souvenir enfance enfanceblend.glb-7d90f9d68782cf2591112fd2dcc56fb1.scn"]
 
 [params]
 

@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://rl8pgy6y3ls1" path="res://portes_jaune.tscn" id="7_xhqtv"]
 [ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="8_qk75m"]
 [ext_resource type="PackedScene" uid="uid://di8l7sfko38il" path="res://portegris.tscn" id="9_qk75m"]
+[ext_resource type="Texture2D" uid="uid://cu3nl07el8b0h" path="res://animation-ezgif.com-gif-to-sprite-converter.png" id="10_g8yhk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws7pc"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -21,6 +22,56 @@ sky_material = SubResource("ProceduralSkyMaterial_ws7pc")
 background_mode = 2
 sky = SubResource("Sky_is63p")
 glow_enabled = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h3iuf"]
+atlas = ExtResource("10_g8yhk")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1600o"]
+atlas = ExtResource("10_g8yhk")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_od3hi"]
+atlas = ExtResource("10_g8yhk")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i76o8"]
+atlas = ExtResource("10_g8yhk")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ytmsh"]
+atlas = ExtResource("10_g8yhk")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rs6xl"]
+atlas = ExtResource("10_g8yhk")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bhunq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h3iuf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1600o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_od3hi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i76o8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ytmsh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rs6xl")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 15.0
+}]
 
 [node name="Node3D" type="Node3D" unique_id=592125768]
 
@@ -74,3 +125,9 @@ transform = Transform3D(0.885, 0, 0, 0, 0.885, 0, 0, 0, 0.885, -1.1779605, 0.500
 
 [node name="porte (2)2" parent="." unique_id=1072010899 instance=ExtResource("9_qk75m")]
 transform = Transform3D(0.62, 0, 0, 0, 0.62, 0, 0, 0, 0.62, -1.3196189, 0.5127542, 1.3482943)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=3525996]
+position = Vector2(-48, -8)
+sprite_frames = SubResource("SpriteFrames_bhunq")
+frame = 1
+frame_progress = 0.3736496

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://qk7eoosq7m6y"]
+
+[ext_resource type="PackedScene" uid="uid://b35hij6sp6oai" path="res://maps/souvenir enfance enfanceblend.glb" id="1_d6fun"]
+
+[node name="Node3D" type="Node3D" unique_id=374120120]
+
+[node name="souvenir enfance enfanceblend" parent="." unique_id=1036456462 instance=ExtResource("1_d6fun")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24815607, 0, 66.35322)
