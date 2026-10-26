@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://d05dl0v78d5x7" path="res://scenes/souvenir_enfance_enfanceblend.tscn" id="1_d6fun"]
 [ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="2_if4l3"]
 [ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="3_4038r"]
+[ext_resource type="Script" uid="uid://fyucd7sj7eyw" path="res://scenes/area_3d.gd" id="4_2k3dv"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -14,8 +15,288 @@ sky_material = SubResource("ProceduralSkyMaterial_if4l3")
 [sub_resource type="Environment" id="Environment_2k3dv"]
 background_mode = 2
 sky = SubResource("Sky_4038r")
-ambient_light_sky_contribution = 0.14
+ambient_light_sky_contribution = 0.08
 glow_enabled = true
+
+[sub_resource type="Animation" id="Animation_alqfr"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpotLight3D:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SpotLight3D2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpotLight3D3:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SpotLight3D4:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("SpotLight3D5:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SpotLight3D6:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SpotLight3D7:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SpotLight3D8:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SpotLight3D9:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("SpotLight3D10:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("SpotLight3D11:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_yqkch"]
+resource_name = "lights in"
+length = 4.0099
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpotLight3D:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SpotLight3D2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.06666667, 1.9000001),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpotLight3D3:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.13333334, 2.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SpotLight3D4:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.23333333, 2.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("SpotLight3D5:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.36666667, 2.4666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SpotLight3D6:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.43333334, 2.5966668),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SpotLight3D7:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.56666666, 3.0066667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SpotLight3D8:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.7, 3.2166667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SpotLight3D9:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.8333333, 3.2166667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("SpotLight3D10:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0.9, 3.5666666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("SpotLight3D11:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(1.0666667, 3.8066666),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6ep0u"]
+_data = {
+&"RESET": SubResource("Animation_alqfr"),
+&"lights in": SubResource("Animation_yqkch")
+}
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(1, 1.9985352, 3.2329102)
 
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
@@ -33,4 +314,150 @@ transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, 0, 0, 109.523964)
 transform = Transform3D(-5.1797993e-08, 0, -1.185, 0, 1.185, 0, 1.185, 0, -5.1797993e-08, -9.111658, 35.163773, 86.56718)
 
 [node name="Portes sérure2" parent="." unique_id=231007691 instance=ExtResource("3_4038r")]
-transform = Transform3D(1.795, 0, 0, 0, 1.795, 0, 0, 0, 1.795, 68.18187, -2.443645, 88.37669)
+transform = Transform3D(2.065, 0, 0, 0, 2.065, 0, 0, 0, 2.065, 68.18187, -2.5576646, 88.14026)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=785476854]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 21.152472, 8.063847, 86.45109)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=1529226448]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 34.28289, 8.063847, 82.88155)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=2040899336]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 34.28289, 8.063847, 91.614174)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=589354872]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 42.917088, 8.063847, 91.614174)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=736385368]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 50.39554, 8.063847, 91.614174)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="." unique_id=314899550]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 57.713078, 8.063847, 91.614174)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="." unique_id=636740685]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 64.63785, 8.063847, 91.614174)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="." unique_id=630482466]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 64.63785, 8.063847, 82.58076)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D12" type="SpotLight3D" parent="." unique_id=1495212150]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 79.71535, 2.282858, 88.73893)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 72.93
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D13" type="SpotLight3D" parent="." unique_id=1472134385]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 93.07798, 1.863122, 88.73893)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D14" type="SpotLight3D" parent="." unique_id=1764989539]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 101.07459, 1.863122, 93.595535)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D15" type="SpotLight3D" parent="." unique_id=677350665]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 101.07459, 3.1164527, 102.22001)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D16" type="SpotLight3D" parent="." unique_id=1450735009]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 102.017845, 3.1164527, 109.944084)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=365861757]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 57.210434, 8.063847, 82.58076)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="." unique_id=879255139]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 50.32802, 8.063847, 82.58076)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="." unique_id=918834003]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 42.693844, 8.063847, 82.58076)
+shadow_enabled = true
+spot_range = 25.759
+spot_attenuation = 0.62
+spot_angle = 74.6
+spot_angle_attenuation = 0.16493869
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=510714210]
+libraries/ = SubResource("AnimationLibrary_6ep0u")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=2036637407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.499212, 0.68135476, 87.42781)
+script = ExtResource("4_2k3dv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1488409251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20729828, 0.3668784, -0.5177002)
+shape = SubResource("BoxShape3D_bhunq")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
