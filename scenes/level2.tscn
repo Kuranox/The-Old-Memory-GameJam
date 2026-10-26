@@ -1,8 +1,36 @@
 [gd_scene format=3 uid="uid://qk7eoosq7m6y"]
 
-[ext_resource type="PackedScene" uid="uid://b35hij6sp6oai" path="res://maps/souvenir enfance enfanceblend.glb" id="1_d6fun"]
+[ext_resource type="PackedScene" uid="uid://d05dl0v78d5x7" path="res://scenes/souvenir_enfance_enfanceblend.tscn" id="1_d6fun"]
+[ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="2_if4l3"]
+[ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="3_4038r"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_4038r"]
+sky_material = SubResource("ProceduralSkyMaterial_if4l3")
+
+[sub_resource type="Environment" id="Environment_2k3dv"]
+background_mode = 2
+sky = SubResource("Sky_4038r")
+ambient_light_sky_contribution = 0.14
+glow_enabled = true
 
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1925461580]
+environment = SubResource("Environment_2k3dv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1823789944]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
 [node name="souvenir enfance enfanceblend" parent="." unique_id=1036456462 instance=ExtResource("1_d6fun")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24815607, 0, 66.35322)
+transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, 0, 0, 109.523964)
+
+[node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_if4l3")]
+transform = Transform3D(-5.1797993e-08, 0, -1.185, 0, 1.185, 0, 1.185, 0, -5.1797993e-08, -9.111658, 35.163773, 86.56718)
+
+[node name="Portes sérure2" parent="." unique_id=231007691 instance=ExtResource("3_4038r")]
+transform = Transform3D(1.795, 0, 0, 0, 1.795, 0, 0, 0, 1.795, 68.18187, -2.443645, 88.37669)
