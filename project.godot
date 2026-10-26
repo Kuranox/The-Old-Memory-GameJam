@@ -13,7 +13,7 @@ config_version=5
 config/name="The Old Memory"
 run/main_scene="uid://02eps4yc74qx"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://d07m7asygetny"
 
 [display]
 
