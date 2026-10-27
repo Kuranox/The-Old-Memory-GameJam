@@ -11,6 +11,7 @@
 [ext_resource type="Script" uid="uid://r7ltosu8buhw" path="res://scripts/timer.gd" id="8_76toy"]
 [ext_resource type="Resource" uid="uid://qhp2re86kufr" path="res://dialogue/enfance.dialogue" id="8_xa7n4"]
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
+[ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="12_8g4ke"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1488,6 +1489,30 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0)
+
+[node name="Enceinte" parent="." unique_id=532138534 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(0.46217197, 0.21352604, 0.42781907, -0.2579567, 0.6123375, -0.026949918, -0.4025926, -0.1472229, 0.5083994, 28.006817, 5.3191853, 95.59039)
+
+[node name="Enceinte2" parent="." unique_id=332171694 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(0.039562613, 0.045812562, 0.6622397, -0.2579567, 0.6123375, -0.026949927, -0.61165226, -0.25528252, 0.05420047, 44.948616, 5.3191853, 95.59039)
+
+[node name="Enceinte3" parent="." unique_id=1224435713 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(-0.6239345, -0.064603806, 0.22081092, -0.09850094, 0.65180063, -0.087628305, -0.20791508, -0.114923894, -0.62111926, 66.871086, 5.3191853, 95.50703)
+
+[node name="Enceinte4" parent="." unique_id=460943298 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(-0.19351208, -0.113407865, -0.6260327, -0.09850093, 0.6518006, -0.087628305, 0.62855065, 0.06722952, -0.20646925, 66.871086, 5.3191853, 77.54239)
+
+[node name="Enceinte5" parent="." unique_id=1210483885 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(-0.19351208, -0.113407865, -0.6260327, -0.09850093, 0.6518006, -0.087628305, 0.62855065, 0.06722952, -0.20646925, 80.43379, 1.1344713, 81.79151)
+
+[node name="Enceinte6" parent="." unique_id=474671381 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(-0.42456928, 0.035674978, -0.5105814, 0.06512683, 0.6617559, -0.007917844, 0.50766593, -0.055058993, -0.42599174, 102.47198, 1.1344713, 86.51757)
+
+[node name="Enceinte7" parent="." unique_id=58017329 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(-0.4017604, -0.15475422, 0.5068183, -0.19827323, 0.63371384, 0.036327716, -0.49142817, -0.12916306, -0.42899954, 104.76221, 2.5390756, 114.278625)
+
+[node name="Enceinte8" parent="." unique_id=2000022542 instance=ExtResource("12_8g4ke")]
+transform = Transform3D(-0.39853314, -0.18842047, 0.49788973, -0.24022104, 0.6186823, 0.04184939, -0.47506914, -0.1547747, -0.43883875, 169.19902, 2.5390756, 132.91382)
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]

@@ -13,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://d04y86mitnguh" path="res://dialogue/ascenseur.dialogue" id="11_8iemx"]
 [ext_resource type="Resource" uid="uid://dvyujaokqc2na" path="res://dialogue/affiche.dialogue" id="12_8iemx"]
 [ext_resource type="Resource" uid="uid://dc2a5igolnkda" path="res://dialogue/b.dialogue" id="13_64w2a"]
+[ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="14_fpun6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -406,6 +407,12 @@ metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DialogueActionable3D6" unique_id=1718719585]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5039978, 0.3901366, -0.30419922)
 shape = SubResource("BoxShape3D_sn0t7")
+
+[node name="Enceinte" parent="." unique_id=532138534 instance=ExtResource("14_fpun6")]
+transform = Transform3D(0.5255028, 0.27297965, -0.31341508, -0.23444866, 0.6118678, 0.13982749, 0.34319198, -5.950796e-16, 0.5754297, -9.920022, 3.5201006, -28.91629)
+
+[node name="Enceinte2" parent="." unique_id=671934983 instance=ExtResource("14_fpun6")]
+transform = Transform3D(-0.39378643, -0.027167043, -0.5413818, -0.23444864, 0.6118677, 0.13982747, 0.48873937, 0.27162445, -0.3691261, -4.7948594, 3.5201006, -29.08273)
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_shape_entered" from="Area3D" to="Area3D" method="_on_body_shape_entered"]
