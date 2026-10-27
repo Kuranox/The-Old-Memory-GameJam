@@ -6,6 +6,9 @@
 [ext_resource type="Script" uid="uid://fyucd7sj7eyw" path="res://scenes/area_3d.gd" id="4_2k3dv"]
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="5_alqfr"]
 [ext_resource type="Script" uid="uid://cvtqnlgbr4wu5" path="res://scripts/animation.gd" id="6_yqkch"]
+[ext_resource type="Script" uid="uid://c5mlp6r4mts0r" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd" id="7_hrcei"]
+[ext_resource type="Resource" uid="uid://qhp2re86kufr" path="res://dialogue/enfance.dialogue" id="8_xa7n4"]
+[ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1035,6 +1038,12 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_7bfhw")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_qr0ht"]
+size = Vector3(1.623169, 2.638153, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bo4dx"]
+size = Vector3(1.8349915, 2.6776047, 1)
+
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1925461580]
@@ -1375,5 +1384,44 @@ mesh = SubResource("ArrayMesh_8g4ke")
 [node name="porte ascenseur 2" type="MeshInstance3D" parent="StaticBody3D2" unique_id=327778756]
 transform = Transform3D(8.795456e-08, 0.0035949117, -0.1949997, -2.7481684e-10, 2.023997, 0.00034634766, 1.165, 2.0604252e-10, 1.4722068e-08, 170.3057, 0.68180585, 131.40997)
 mesh = SubResource("ArrayMesh_56gwk")
+
+[node name="DialogueActionable3D" type="Area3D" parent="." unique_id=121199804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.743496, 0, 95.66362)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("7_hrcei")
+dialogue_resource = ExtResource("8_xa7n4")
+dialogue_cue = "start"
+metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DialogueActionable3D" unique_id=1196785654]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.07318115, 0.5558624, 0)
+shape = SubResource("BoxShape3D_qr0ht")
+
+[node name="DialogueActionable3D2" type="Area3D" parent="." unique_id=897141107]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 49.344524, -0.26932353, 83.32422)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("7_hrcei")
+dialogue_resource = ExtResource("9_xa7n4")
+dialogue_cue = "start"
+metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DialogueActionable3D2" unique_id=1810812757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2134552, 0.22780228, 0)
+shape = SubResource("BoxShape3D_bo4dx")
+
+[node name="DialogueActionable3D3" type="Area3D" parent="." unique_id=614670274]
+transform = Transform3D(0.60354716, 0, -0.7973273, 0, 1, 0, 0.7973273, 0, 0.60354716, 64.363075, -0.26932353, 81.9819)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("7_hrcei")
+dialogue_resource = ExtResource("8_xa7n4")
+dialogue_cue = "start"
+metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DialogueActionable3D3" unique_id=1444070069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2134552, 0.22780228, 0)
+shape = SubResource("BoxShape3D_bo4dx")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

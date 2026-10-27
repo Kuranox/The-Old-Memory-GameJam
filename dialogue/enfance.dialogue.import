@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://qhp2re86kufr"
+path="res://.godot/imported/enfance.dialogue-6194d007999d61308f02916ab5a8a212.tres"
+
+[deps]
+
+source_file="res://dialogue/enfance.dialogue"
+dest_files=["res://.godot/imported/enfance.dialogue-6194d007999d61308f02916ab5a8a212.tres"]
+
+[params]
+
+defaults=true
