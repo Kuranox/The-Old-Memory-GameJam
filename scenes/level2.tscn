@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://fyucd7sj7eyw" path="res://scenes/area_3d.gd" id="4_2k3dv"]
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="5_alqfr"]
 [ext_resource type="Script" uid="uid://cvtqnlgbr4wu5" path="res://scripts/animation.gd" id="6_yqkch"]
+[ext_resource type="Script" uid="uid://dqdo2tkjsletr" path="res://scenes/ascenseurr.gd" id="7_bo4dx"]
 [ext_resource type="Script" uid="uid://c5mlp6r4mts0r" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd" id="7_hrcei"]
 [ext_resource type="Resource" uid="uid://qhp2re86kufr" path="res://dialogue/enfance.dialogue" id="8_xa7n4"]
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
@@ -913,6 +914,9 @@ shadow_mesh = SubResource("ArrayMesh_f7htm")
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_bhunq"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_xa7n4"]
+size = Vector3(0.5199585, 1.2768555, 2.1291199)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1jrv3"]
 resource_name = "Matériau.001"
 cull_mode = 2
@@ -1057,7 +1061,7 @@ shadow_enabled = true
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, 0, 0, 109.523964)
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_if4l3")]
-transform = Transform3D(-5.1797993e-08, 0, -1.185, 0, 1.185, 0, 1.185, 0, -5.1797993e-08, -9.111658, 35.163773, 86.56718)
+transform = Transform3D(-5.1797993e-08, 0, -1.185, 0, 1.185, 0, 1.185, 0, -5.1797993e-08, 165.94658, 0.75154305, 129.01662)
 
 [node name="Portes sérure2" parent="." unique_id=231007691 instance=ExtResource("3_4038r")]
 transform = Transform3D(2.065, 0, 0, 0, 2.065, 0, 0, 0, 2.065, 68.18187, -2.5576646, 88.14026)
@@ -1340,6 +1344,15 @@ script = ExtResource("6_yqkch")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=782981168]
 shape = SubResource("SphereShape3D_bhunq")
+
+[node name="Area3D3" type="Area3D" parent="." unique_id=2094059101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170.4382, 0.36503989, 128.8609)
+collision_mask = 8
+script = ExtResource("7_bo4dx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D3" unique_id=1187551371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.060272217, 0.13842773, 0.12138367)
+shape = SubResource("BoxShape3D_xa7n4")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2128647336]
 

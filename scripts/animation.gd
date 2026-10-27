@@ -4,3 +4,4 @@ extends Area3D
 
 func interact() -> void:
 	animation_player.play("open")
+	queue_free()
