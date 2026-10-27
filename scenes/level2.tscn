@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://cvtqnlgbr4wu5" path="res://scripts/animation.gd" id="6_yqkch"]
 [ext_resource type="Script" uid="uid://dqdo2tkjsletr" path="res://scenes/ascenseurr.gd" id="7_bo4dx"]
 [ext_resource type="Script" uid="uid://c5mlp6r4mts0r" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd" id="7_hrcei"]
+[ext_resource type="Script" uid="uid://r7ltosu8buhw" path="res://scripts/timer.gd" id="8_76toy"]
 [ext_resource type="Resource" uid="uid://qhp2re86kufr" path="res://dialogue/enfance.dialogue" id="8_xa7n4"]
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
 
@@ -326,6 +327,18 @@ tracks/24/keys = {
 "update": 0,
 "values": [Vector3(170.38467, 0.28701648, 126.741104)]
 }
+tracks/25/type = "value"
+tracks/25/imported = false
+tracks/25/enabled = true
+tracks/25/path = NodePath("ColorRect:color")
+tracks/25/interp = 1
+tracks/25/loop_wrap = true
+tracks/25/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_hrcei"]
 resource_name = "ascenseur"
@@ -377,6 +390,21 @@ tracks/3/keys = {
 "transitions": PackedFloat32Array(0.3, 0.3),
 "update": 0,
 "values": [Vector3(170.38467, 0.28701648, 126.741104), Vector3(170.38467, 0.28701648, 128.681)]
+}
+
+[sub_resource type="Animation" id="Animation_76toy"]
+resource_name = "end"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_yqkch"]
@@ -643,6 +671,7 @@ tracks/9/keys = {
 _data = {
 &"RESET": SubResource("Animation_alqfr"),
 &"ascenseur": SubResource("Animation_hrcei"),
+&"end": SubResource("Animation_76toy"),
 &"lights in": SubResource("Animation_yqkch"),
 &"open": SubResource("Animation_6ep0u")
 }
@@ -917,6 +946,9 @@ shadow_mesh = SubResource("ArrayMesh_f7htm")
 [sub_resource type="BoxShape3D" id="BoxShape3D_xa7n4"]
 size = Vector3(0.5199585, 1.2768555, 2.1291199)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_8g4ke"]
+size = Vector3(2.837082, 1.2768555, 2.1291199)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1jrv3"]
 resource_name = "Matériau.001"
 cull_mode = 2
@@ -1061,7 +1093,7 @@ shadow_enabled = true
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, 0, 0, 109.523964)
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_if4l3")]
-transform = Transform3D(-5.1797993e-08, 0, -1.185, 0, 1.185, 0, 1.185, 0, -5.1797993e-08, 165.94658, 0.75154305, 129.01662)
+transform = Transform3D(-5.1797993e-08, 0, -1.185, 0, 1.185, 0, 1.185, 0, -5.1797993e-08, -9.041501, 40.218254, 86.94603)
 
 [node name="Portes sérure2" parent="." unique_id=231007691 instance=ExtResource("3_4038r")]
 transform = Transform3D(2.065, 0, 0, 0, 2.065, 0, 0, 0, 2.065, 68.18187, -2.5576646, 88.14026)
@@ -1354,6 +1386,15 @@ script = ExtResource("7_bo4dx")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.060272217, 0.13842773, 0.12138367)
 shape = SubResource("BoxShape3D_xa7n4")
 
+[node name="Area3D4" type="Area3D" parent="." unique_id=2069521067]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171.81339, 0.36503989, 128.8609)
+collision_mask = 15
+script = ExtResource("8_76toy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D4" unique_id=1847876405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.61309814, 0.13842773, 0.12138367)
+shape = SubResource("BoxShape3D_8g4ke")
+
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=2128647336]
 
 [node name="Cube_016" type="MeshInstance3D" parent="StaticBody3D" unique_id=868150212]
@@ -1437,5 +1478,18 @@ metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2134552, 0.22780228, 0)
 shape = SubResource("BoxShape3D_bo4dx")
 
+[node name="Timer" type="Timer" parent="." unique_id=478165535]
+wait_time = 4.800000000000001
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1414710080]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]
+[connection signal="body_entered" from="Area3D4" to="Area3D4" method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="Area3D4" method="_on_timer_timeout"]
