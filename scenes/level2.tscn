@@ -274,6 +274,106 @@ tracks/20/keys = {
 "update": 0,
 "values": [Vector3(98.24098, 0.66074604, 114.476204)]
 }
+tracks/21/type = "value"
+tracks/21/imported = false
+tracks/21/enabled = true
+tracks/21/path = NodePath("StaticBody3D2/porte ascenseur 2:position")
+tracks/21/interp = 1
+tracks/21/loop_wrap = true
+tracks/21/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(170.3057, 0.68180585, 131.40997)]
+}
+tracks/22/type = "value"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("StaticBody3D2/porte ascenseur2:position")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(170.31293, 0.67482793, 131.54974)]
+}
+tracks/23/type = "value"
+tracks/23/imported = false
+tracks/23/enabled = true
+tracks/23/path = NodePath("StaticBody3D2/porte ascenseur:position")
+tracks/23/interp = 1
+tracks/23/loop_wrap = true
+tracks/23/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(170.40306, 0.68177533, 126.58857)]
+}
+tracks/24/type = "value"
+tracks/24/imported = false
+tracks/24/enabled = true
+tracks/24/path = NodePath("StaticBody3D2/porte ascenseur h:position")
+tracks/24/interp = 1
+tracks/24/loop_wrap = true
+tracks/24/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(170.38467, 0.28701648, 126.741104)]
+}
+
+[sub_resource type="Animation" id="Animation_hrcei"]
+resource_name = "ascenseur"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("StaticBody3D2/porte ascenseur 2:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(170.3057, 0.68180585, 131.40997), Vector3(170.3057, 0.68180585, 129.885)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StaticBody3D2/porte ascenseur2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(170.31293, 0.67482793, 131.54974), Vector3(170.31293, 0.67482793, 129.885)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("StaticBody3D2/porte ascenseur:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(170.40306, 0.68177533, 126.58857), Vector3(170.40306, 0.68177533, 128.681)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("StaticBody3D2/porte ascenseur h:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(170.38467, 0.28701648, 126.741104), Vector3(170.38467, 0.28701648, 128.681)]
+}
 
 [sub_resource type="Animation" id="Animation_yqkch"]
 resource_name = "lights in"
@@ -538,6 +638,7 @@ tracks/9/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_6ep0u"]
 _data = {
 &"RESET": SubResource("Animation_alqfr"),
+&"ascenseur": SubResource("Animation_hrcei"),
 &"lights in": SubResource("Animation_yqkch"),
 &"open": SubResource("Animation_6ep0u")
 }
@@ -857,6 +958,83 @@ size = Vector3(0.2685547, 3.451416, 3.9476929)
 [sub_resource type="BoxShape3D" id="BoxShape3D_sn0t7"]
 size = Vector3(3.6228027, 4.2157288, 0.16113281)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_yqkch"]
+size = Vector3(12.419987, 82.395584, 45.08034)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6ep0u"]
+size = Vector3(3.5273519, 28.678371, 11.4835005)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nplyd"]
+resource_name = "Matériau.083"
+cull_mode = 2
+albedo_color = Color(0.554164, 0.554164, 0.554164, 1)
+metallic = 0.6460177
+roughness = 0.5
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_67yr8"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Matériau.083",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8g4ke"]
+resource_name = "souvenir enfance enfanceblend_Cube_070"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_nplyd"),
+"name": "Matériau.083",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_67yr8")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7bfhw"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Matériau.083",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_56gwk"]
+resource_name = "souvenir enfance enfanceblend_Cube_204"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_nplyd"),
+"name": "Matériau.083",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_7bfhw")
+
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1925461580]
@@ -992,6 +1170,95 @@ spot_attenuation = 0.62
 spot_angle = 59.6
 spot_angle_attenuation = 8.574176
 
+[node name="SpotLight3D17" type="SpotLight3D" parent="." unique_id=76368964]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 109.043945, 2.8849354, 100.21037)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D18" type="SpotLight3D" parent="." unique_id=592057203]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 124.94625, 4.9607034, 100.21037)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D19" type="SpotLight3D" parent="." unique_id=1621562584]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 133.08679, 5.0262375, 100.21037)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D21" type="SpotLight3D" parent="." unique_id=1714751832]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 143.06142, 4.8873763, 81.079285)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 59.6
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D22" type="SpotLight3D" parent="." unique_id=2071559767]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 154.79897, 4.362902, 100.553055)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 52.49
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D23" type="SpotLight3D" parent="." unique_id=419914033]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 143.71011, 4.362902, 117.8552)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 57.23
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D24" type="SpotLight3D" parent="." unique_id=2102743317]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 143.71011, 4.362902, 125.37108)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 57.23
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D25" type="SpotLight3D" parent="." unique_id=342288645]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 149.99594, 4.362902, 128.82542)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 57.23
+spot_angle_attenuation = 8.574176
+
+[node name="SpotLight3D26" type="SpotLight3D" parent="." unique_id=591951059]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 165.66551, 3.3502202, 128.82542)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 18.116
+spot_attenuation = 0.62
+spot_angle = 57.23
+
+[node name="SpotLight3D20" type="SpotLight3D" parent="." unique_id=1188638321]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 142.92482, 3.9328032, 100.21037)
+light_energy = 2.109
+shadow_enabled = true
+spot_range = 67.365
+spot_attenuation = 0.62
+spot_angle = 66.71
+spot_angle_attenuation = 8.574176
+
 [node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=365861757]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 57.210434, 8.063847, 82.58076)
 visible = false
@@ -1090,5 +1357,23 @@ shape = SubResource("BoxShape3D_riqys")
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" unique_id=133282638]
 transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, -1.4210855e-14, 0, 1, 101.132, 4.642, 97.852)
 shape = SubResource("BoxShape3D_sn0t7")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="." unique_id=2083004919]
+
+[node name="porte ascenseur2" type="CollisionShape3D" parent="StaticBody3D2" unique_id=1386382501]
+transform = Transform3D(0.039526835, -6.8659036e-05, -6.0729444e-09, -7.020491e-05, -0.038656477, 3.5160796e-09, -5.9745235e-09, -3.3690868e-09, -0.040219292, 170.31293, 0.67482793, 131.54974)
+shape = SubResource("BoxShape3D_yqkch")
+
+[node name="porte ascenseur h" type="CollisionShape3D" parent="StaticBody3D2" unique_id=1806313230]
+transform = Transform3D(0.15099975, -0.00026464337, -2.2800364e-08, -0.00026819564, -0.14899978, 1.3200829e-08, -2.2823777e-08, -1.2986004e-08, -0.151, 170.38467, 0.28701648, 126.741104)
+shape = SubResource("BoxShape3D_6ep0u")
+
+[node name="porte ascenseur" type="MeshInstance3D" parent="StaticBody3D2" unique_id=1322808489]
+transform = Transform3D(8.795456e-08, 0.003594912, -0.1949997, -2.7481686e-10, 2.023997, 0.0003463477, 1.165, 2.0604254e-10, 1.4722068e-08, 170.40306, 0.68177533, 126.58857)
+mesh = SubResource("ArrayMesh_8g4ke")
+
+[node name="porte ascenseur 2" type="MeshInstance3D" parent="StaticBody3D2" unique_id=327778756]
+transform = Transform3D(8.795456e-08, 0.0035949117, -0.1949997, -2.7481684e-10, 2.023997, 0.00034634766, 1.165, 2.0604252e-10, 1.4722068e-08, 170.3057, 0.68180585, 131.40997)
+mesh = SubResource("ArrayMesh_56gwk")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
