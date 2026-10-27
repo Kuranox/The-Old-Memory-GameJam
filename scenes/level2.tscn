@@ -1514,6 +1514,30 @@ transform = Transform3D(-0.4017604, -0.15475422, 0.5068183, -0.19827323, 0.63371
 [node name="Enceinte8" parent="." unique_id=2000022542 instance=ExtResource("12_8g4ke")]
 transform = Transform3D(-0.39853314, -0.18842047, 0.49788973, -0.24022104, 0.6186823, 0.04184939, -0.47506914, -0.1547747, -0.43883875, 169.19902, 2.5390756, 132.91382)
 
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1905421217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.380764, 5.0010805, 95.053505)
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=1179230391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.189243, 5.0010805, 95.053505)
+
+[node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="." unique_id=1775535930]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.09131, 5.0010805, 95.053505)
+
+[node name="AudioStreamPlayer3D4" type="AudioStreamPlayer3D" parent="." unique_id=1842357685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.40159, 5.0010805, 78.14741)
+
+[node name="AudioStreamPlayer3D5" type="AudioStreamPlayer3D" parent="." unique_id=1976490756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80.31444, 0.7690374, 82.30307)
+
+[node name="AudioStreamPlayer3D6" type="AudioStreamPlayer3D" parent="." unique_id=1869696274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101.90777, 0.7690374, 87.2423)
+
+[node name="AudioStreamPlayer3D7" type="AudioStreamPlayer3D" parent="." unique_id=335278416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.506676, 2.4585612, 113.74464)
+
+[node name="AudioStreamPlayer3D8" type="AudioStreamPlayer3D" parent="." unique_id=1425523089]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 168.712, 2.4585612, 132.47571)
+
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D4" to="Area3D4" method="_on_body_entered"]
