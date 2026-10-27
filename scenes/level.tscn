@@ -125,7 +125,7 @@ shape = SubResource("BoxShape3D_bhunq")
 
 [node name="Area3D2" type="Area3D" parent="." unique_id=1249508053]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5696073, 1.0726483, -3.6915858)
-collision_mask = 8
+collision_mask = 15
 script = ExtResource("9_8c41q")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=1809709855]
