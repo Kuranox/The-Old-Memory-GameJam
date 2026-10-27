@@ -1347,7 +1347,7 @@ shape = SubResource("SphereShape3D_bhunq")
 
 [node name="Area3D3" type="Area3D" parent="." unique_id=2094059101]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170.4382, 0.36503989, 128.8609)
-collision_mask = 8
+collision_mask = 15
 script = ExtResource("7_bo4dx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D3" unique_id=1187551371]
@@ -1438,3 +1438,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2134552, 0.22780228, 0)
 shape = SubResource("BoxShape3D_bo4dx")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
+[connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]

@@ -3,4 +3,4 @@ extends Area3D
 
 func _on_body_entered(body: Node3D) -> void:
 	animation_player.play("ascenseur")
-	
+	queue_free()
