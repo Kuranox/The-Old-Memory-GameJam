@@ -14014,7 +14014,7 @@ size = Vector3(3.586174, 4.2853723, 10.517825)
 size = Vector3(15.363689, 0.97759306, 7.134676)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_r5hyl"]
-size = Vector3(168.8814, 0.97759306, 259.08264)
+size = Vector3(195.80096, 0.97759306, 259.08264)
 
 [node name="souvenir enfance enfanceblend" type="StaticBody3D" unique_id=305848820]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 60.123833)
@@ -15952,5 +15952,5 @@ transform = Transform3D(0.899445, -0.43703407, 0, 0.43703416, 0.8994448, 0, 0, 0
 shape = SubResource("BoxShape3D_geicc")
 
 [node name="CollisionShape3D48" type="CollisionShape3D" parent="." unique_id=1907579844]
-transform = Transform3D(1.0000001, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 516.96234, -3.6232657, -43.713257)
+transform = Transform3D(1.0000001, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 503.50253, -3.6232657, -43.713257)
 shape = SubResource("BoxShape3D_r5hyl")
