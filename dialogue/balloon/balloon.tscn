@@ -115,6 +115,7 @@ func _notification(what: int) -> void:
 ## Start some dialogue
 func start(with_dialogue_resource: DialogueResource = null, cue: String = \"\", extra_game_states: Array = []) -> void:
 	temporary_game_states = [self] + extra_game_states
+	$Balloon/MarginContainer/MarginContainer/HBoxContainer/Control/AnimationPlayer.play(\"enter\")
 	is_waiting_for_input = false
 	if is_instance_valid(with_dialogue_resource):
 		dialogue_resource = with_dialogue_resource
@@ -332,6 +333,21 @@ tracks/0/keys = {
 "values": [Vector2(4, 99), Vector2(0, -2)]
 }
 
+[sub_resource type="Animation" id="Animation_ed4r0"]
+resource_name = "finish"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../../..:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(0, -2), Vector2(2, 132)]
+}
+
 [sub_resource type="Animation" id="Animation_qkmqt"]
 resource_name = "progress"
 loop_mode = 1
@@ -352,6 +368,7 @@ tracks/0/keys = {
 _data = {
 &"RESET": SubResource("Animation_nlsx6"),
 &"enter": SubResource("Animation_mpo2j"),
+&"finish": SubResource("Animation_ed4r0"),
 &"progress": SubResource("Animation_qkmqt")
 }
 
