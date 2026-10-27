@@ -53,6 +53,9 @@ func interact() -> void:
 	if is_instance_valid(dialogue_resource) and not dialogue_cue.is_empty():
 		dialogue_balloon = start_dialogue.call(dialogue_resource, dialogue_cue, [{ actionable = self }, owner])
 	actioned.emit()
+	
+	
+	
 
 
 ## Find the nearest [DialogueActionable3D] to a given position.
