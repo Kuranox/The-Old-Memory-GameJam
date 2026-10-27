@@ -2158,6 +2158,15 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ffl5h")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_riqys"]
+size = Vector3(0.73101807, 3.278244, 1.8124695)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bh4jl"]
+size = Vector3(1.0977936, 3.278244, 2.9868698)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_n2q4i"]
+size = Vector3(1.0977936, 3.278244, 2.3282604)
+
 [sub_resource type="ArrayMesh" id="ArrayMesh_837bd"]
 _surfaces = [{
 "aabb": AABB(-1, -1, -1, 2, 2, 2),
@@ -5791,7 +5800,7 @@ albedo_color = Color(0.554164, 0.554164, 0.554164, 1)
 metallic = 0.6460177
 roughness = 0.5
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_67yr8"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_4c2wt"]
 _surfaces = [{
 "aabb": AABB(-1, -1, -1, 2, 2, 2),
 "format": 34896613377,
@@ -5821,7 +5830,7 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_67yr8")
+shadow_mesh = SubResource("ArrayMesh_4c2wt")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2lglb"]
 resource_name = "Matériau.006"
@@ -5890,7 +5899,7 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_efve7")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_7bfhw"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_vegq0"]
 _surfaces = [{
 "aabb": AABB(-1, -1, -1, 2, 2, 2),
 "format": 34896613377,
@@ -5920,7 +5929,7 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_7bfhw")
+shadow_mesh = SubResource("ArrayMesh_vegq0")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vqq5q"]
 resource_name = "Matériau.035"
@@ -14218,6 +14227,18 @@ mesh = SubResource("ArrayMesh_88dvi")
 [node name="Cube_047" type="MeshInstance3D" parent="." unique_id=410828906]
 transform = Transform3D(0, 0, 3.2193987, 0, 0.6318169, 0, -9.368238, 0, 0, 257.23892, 7.8072257, -68.62428)
 mesh = SubResource("ArrayMesh_5yohb")
+
+[node name="CollisionShape3D38" type="CollisionShape3D" parent="." unique_id=1676402421]
+transform = Transform3D(-3.1189015e-07, 0, 1, 0, 5.911171, 0, -2.616324, 0, -1.192093e-07, 419.68878, 6.3052464, -26.951199)
+shape = SubResource("BoxShape3D_riqys")
+
+[node name="CollisionShape3D39" type="CollisionShape3D" parent="." unique_id=475189971]
+transform = Transform3D(-3.1189015e-07, 0, 1, 0, 5.911171, 0, -2.616324, 0, -1.192093e-07, 430.42932, 6.3052464, -31.668314)
+shape = SubResource("BoxShape3D_bh4jl")
+
+[node name="CollisionShape3D104" type="CollisionShape3D" parent="." unique_id=398621358]
+transform = Transform3D(-3.1189015e-07, 0, 1, 0, 5.911171, 0, -2.616324, 0, -1.192093e-07, 446.76086, 6.3052464, -26.880241)
+shape = SubResource("BoxShape3D_n2q4i")
 
 [node name="Cube_048" type="MeshInstance3D" parent="." unique_id=2088717888]
 transform = Transform3D(-9.368238, 0, -1.0490133e-06, 0, 0.6318169, 0, 3.0525596e-06, 0, -3.2193987, 332.37814, 12.231283, -25.352512)
