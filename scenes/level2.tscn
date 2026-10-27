@@ -1479,7 +1479,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2134552, 0.22780228, 0)
 shape = SubResource("BoxShape3D_bo4dx")
 
 [node name="Timer" type="Timer" parent="." unique_id=478165535]
-wait_time = 4.800000000000001
+wait_time = 3.8
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1414710080]
 anchors_preset = 15
