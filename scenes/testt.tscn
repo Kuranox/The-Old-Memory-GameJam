@@ -10,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="8_qk75m"]
 [ext_resource type="PackedScene" uid="uid://di8l7sfko38il" path="res://portegris.tscn" id="9_qk75m"]
 [ext_resource type="Texture2D" uid="uid://cu3nl07el8b0h" path="res://animation-ezgif.com-gif-to-sprite-converter.png" id="10_g8yhk"]
+[ext_resource type="Script" uid="uid://c5mlp6r4mts0r" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd" id="11_1600o"]
+[ext_resource type="Resource" uid="uid://d04y86mitnguh" path="res://dialogue/ascenseur.dialogue" id="12_od3hi"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ws7pc"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -73,6 +75,8 @@ animations = [{
 "speed": 15.0
 }]
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_bhunq"]
+
 [node name="Node3D" type="Node3D" unique_id=592125768]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=420946027]
@@ -131,3 +135,16 @@ position = Vector2(-48, -8)
 sprite_frames = SubResource("SpriteFrames_bhunq")
 frame = 1
 frame_progress = 0.3736496
+
+[node name="DialogueActionable3D" type="Area3D" parent="." unique_id=914663460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.779618, 1.5501988, -0.71548545)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("11_1600o")
+dialogue_resource = ExtResource("12_od3hi")
+dialogue_cue = "start"
+metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DialogueActionable3D" unique_id=81896104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17717624, 0)
+shape = SubResource("SphereShape3D_bhunq")

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://d04y86mitnguh"
+path="res://.godot/imported/ascenseur.dialogue-bbe5a9c0f3aeb3cba72af3f5dfb70ba5.tres"
+
+[deps]
+
+source_file="res://dialogue/ascenseur.dialogue"
+dest_files=["res://.godot/imported/ascenseur.dialogue-bbe5a9c0f3aeb3cba72af3f5dfb70ba5.tres"]
+
+[params]
+
+defaults=true

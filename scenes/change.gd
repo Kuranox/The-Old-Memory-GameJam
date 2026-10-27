@@ -16,4 +16,4 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node3D) -> void:
 	animation_player.play("switch")
 	await animation_player.animation_finished
-	get_tree().change_scene_to_file("res://scenes/testt.tscn")
+	get_tree().change_scene_to_file("res://scenes/level2.tscn")

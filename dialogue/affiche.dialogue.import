@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dvyujaokqc2na"
+path="res://.godot/imported/affiche.dialogue-70730759853680056fed84fa42d6a992.tres"
+
+[deps]
+
+source_file="res://dialogue/affiche.dialogue"
+dest_files=["res://.godot/imported/affiche.dialogue-70730759853680056fed84fa42d6a992.tres"]
+
+[params]
+
+defaults=true
