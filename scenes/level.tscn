@@ -9,7 +9,8 @@
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="7_klq6b"]
 [ext_resource type="Script" uid="uid://b33kmtusbgsm6" path="res://scenes/change.gd" id="8_b121j"]
 [ext_resource type="Script" uid="uid://nvrq0ooor6ak" path="res://scenes/tuto.gd" id="9_8c41q"]
-[ext_resource type="Script" uid="uid://bnenagr2t13ud" path="res://scenes/ascenseur.gd" id="10_olg7q"]
+[ext_resource type="Script" uid="uid://c5mlp6r4mts0r" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd" id="10_t1rx8"]
+[ext_resource type="Resource" uid="uid://d04y86mitnguh" path="res://dialogue/ascenseur.dialogue" id="11_8iemx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -71,8 +72,7 @@ _data = {
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhunq"]
 albedo_color = Color(0, 0, 0, 1)
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_6f8o3"]
-radius = 0.56090254
+[sub_resource type="SphereShape3D" id="SphereShape3D_64w2a"]
 
 [node name="Node3D" type="Node3D" unique_id=1704923300]
 
@@ -311,15 +311,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.819777, -30.557775, -22.333
 size = Vector3(2.7788696, 0.16586304, 2.5944214)
 material = SubResource("StandardMaterial3D_bhunq")
 
-[node name="Area3D3" type="Area3D" parent="." unique_id=1023256343]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.209765, 1.9582772, 18.488182)
+[node name="DialogueActionable3D" type="Area3D" parent="." unique_id=1010873543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.329513, 1.8089101, 18.89417)
 collision_layer = 4
 collision_mask = 0
-script = ExtResource("10_olg7q")
+script = ExtResource("10_t1rx8")
+dialogue_resource = ExtResource("11_8iemx")
+dialogue_cue = "start"
+metadata/_custom_type_script = "uid://c5mlp6r4mts0r"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D3" unique_id=1760482707]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.31921387)
-shape = SubResource("SphereShape3D_6f8o3")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DialogueActionable3D" unique_id=612237716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.17717624, 0)
+shape = SubResource("SphereShape3D_64w2a")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_shape_entered" from="Area3D" to="Area3D" method="_on_body_shape_entered"]
