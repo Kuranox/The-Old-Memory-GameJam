@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://dlhbov8ddyv5c"]
 
 [ext_resource type="PackedScene" uid="uid://qabtinxgood5" path="res://scenes/menu.tscn" id="1_hbofl"]
+[ext_resource type="VideoStream" uid="uid://beacaufu18qny" path="res://Godot_splash_screen_original_logo_dark.ogv" id="2_nm4w2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hbofl"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -224,20 +225,25 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28819895, 0, 0.2514894)
 
 [node name="SubViewport" type="SubViewport" parent="." unique_id=353178984]
-size = Vector2i(1152, 648)
-
-[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=1470343982]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.301575, 0, 0)
+size = Vector2i(718, 513)
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=1151031580]
 offset_right = 40.0
 offset_bottom = 40.0
+stream = ExtResource("2_nm4w2")
+autoplay = true
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=1602512235]
+transform = Transform3D(-0.7043955, 0, 0.70980775, 0, 1, 0, -0.70980775, 0, -0.7043955, 27.24569, 0, 0)
 
 [node name="Cylindre_031" type="MeshInstance3D" parent="." unique_id=106858474]
 transform = Transform3D(-1.1766566, 0, -0.08972928, 0, 27.366741, 0, 0.08972928, 0, -1.1766566, 21.10255, -7.981603, 54.4925)
 mesh = SubResource("ArrayMesh_hbofl")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="Cylindre_031" unique_id=2039285522]
-transform = Transform3D(-0.84740484, 0, -0.00068420917, 0, 0.036540706, 0, 0.00068420917, 0, -0.84740484, 0.1083107, 0.3984809, 3.8833313)
+transform = Transform3D(0.8473332, 2.832305e-09, 0.01102671, -6.657405e-08, 0.036540713, 6.803035e-08, -0.011026718, -2.9706237e-09, 0.8473333, 0.10831261, 0.423433, 3.8833084)
 size = Vector3(19.733341, 14.620754, 0.4033203)
 material = SubResource("StandardMaterial3D_bhunq")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=331332251]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.33087, 0, 23.224022)
