@@ -1,7 +1,10 @@
 [gd_scene format=4 uid="uid://dlhbov8ddyv5c"]
 
+[ext_resource type="Script" uid="uid://dgph1lqh5e1hm" path="res://scripts/menuu.gd" id="1_ghcb3"]
 [ext_resource type="PackedScene" uid="uid://qabtinxgood5" path="res://scenes/menu.tscn" id="1_hbofl"]
-[ext_resource type="VideoStream" uid="uid://beacaufu18qny" path="res://Godot_splash_screen_original_logo_dark.ogv" id="2_nm4w2"]
+[ext_resource type="PackedScene" uid="uid://dmunuys4wmyw0" path="res://scenes/team_carton.tscn" id="4_0p5sp"]
+[ext_resource type="AudioStream" uid="uid://bv0dkch8b4x38" path="res://assets/gamejam.mp3" id="4_r54dt"]
+[ext_resource type="PackedScene" uid="uid://d1xsnqcc5irlb" path="res://assets/godot logo.glb" id="5_di8yu"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hbofl"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -13,6 +16,7 @@ sky_material = SubResource("ProceduralSkyMaterial_hbofl")
 [sub_resource type="Environment" id="Environment_ghcb3"]
 background_mode = 2
 sky = SubResource("Sky_nm4w2")
+ambient_light_sky_contribution = 0.5
 glow_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ff8r"]
@@ -204,15 +208,86 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_05p0l")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_sn0t7"]
-viewport_path = NodePath("SubViewport")
+[sub_resource type="Animation" id="Animation_nm4w2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(16.33087, 0, 23.224022)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -3.1415925, 0)]
+}
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bhunq"]
-resource_local_to_scene = true
-shading_mode = 0
-albedo_texture = SubResource("ViewportTexture_sn0t7")
+[sub_resource type="Animation" id="Animation_ghcb3"]
+resource_name = "camera"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(16.33087, 0, 23.224022), Vector3(45.524, 2.034, 0.153)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(0, 2.8797936, 0), Vector3(0, 1.5707967, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_r54dt"]
+resource_name = "camera 2"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector3(45.524, 2.034, 0.15299988), Vector3(39.104, 2.034, 0.153)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r54dt"]
+_data = {
+&"RESET": SubResource("Animation_nm4w2"),
+&"camera": SubResource("Animation_ghcb3"),
+&"camera 2": SubResource("Animation_r54dt")
+}
 
 [node name="Node3D" type="Node3D" unique_id=1126795234]
+script = ExtResource("1_ghcb3")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1975511712]
 environment = SubResource("Environment_ghcb3")
@@ -224,26 +299,44 @@ shadow_enabled = true
 [node name="Intro " parent="." unique_id=501180413 instance=ExtResource("1_hbofl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28819895, 0, 0.2514894)
 
-[node name="SubViewport" type="SubViewport" parent="." unique_id=353178984]
-size = Vector2i(718, 513)
-
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=1151031580]
-offset_right = 40.0
-offset_bottom = 40.0
-stream = ExtResource("2_nm4w2")
-autoplay = true
-
-[node name="Camera3D" type="Camera3D" parent="SubViewport" unique_id=1602512235]
-transform = Transform3D(-0.7043955, 0, 0.70980775, 0, 1, 0, -0.70980775, 0, -0.7043955, 27.24569, 0, 0)
-
 [node name="Cylindre_031" type="MeshInstance3D" parent="." unique_id=106858474]
-transform = Transform3D(-1.1766566, 0, -0.08972928, 0, 27.366741, 0, 0.08972928, 0, -1.1766566, 21.10255, -7.981603, 54.4925)
+transform = Transform3D(-1.1667179, 0, 0.17703533, 0, 27.366741, 0, -0.17703533, 0, -1.1667179, 20.508467, -7.981603, 54.62236)
 mesh = SubResource("ArrayMesh_hbofl")
 
-[node name="CSGBox3D" type="CSGBox3D" parent="Cylindre_031" unique_id=2039285522]
-transform = Transform3D(0.8473332, 2.832305e-09, 0.01102671, -6.657405e-08, 0.036540713, 6.803035e-08, -0.011026718, -2.9706237e-09, 0.8473333, 0.10831261, 0.423433, 3.8833084)
-size = Vector3(19.733341, 14.620754, 0.4033203)
-material = SubResource("StandardMaterial3D_bhunq")
-
 [node name="Camera3D" type="Camera3D" parent="." unique_id=331332251]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 16.33087, 0, 23.224022)
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 16.33087, 0, 23.224022)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=365745159]
+libraries/ = SubResource("AnimationLibrary_r54dt")
+
+[node name="Timer" type="Timer" parent="." unique_id=969634877]
+wait_time = 3.1999999999999997
+one_shot = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1028764393]
+stream = ExtResource("4_r54dt")
+volume_db = -23.046
+autoplay = true
+parameters/looping = true
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1487681218]
+transform = Transform3D(-0.13685493, -0.76301956, 0.6317214, 0.957099, 0.062574275, 0.282924, -0.255406, 0.6433394, 0.72172165, 27.212185, 5.026021, 34.658974)
+light_energy = 16.0
+shadow_enabled = true
+spot_range = 44.854
+spot_angle = 82.28
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=2069115001]
+transform = Transform3D(-0.27066204, -0.15555784, 0.9500231, 0.957099, 0.06257428, 0.282924, -0.10345805, 0.9858429, 0.13194779, 27.212185, 5.026021, -19.39672)
+light_energy = 16.0
+shadow_enabled = true
+spot_range = 44.854
+spot_angle = 82.28
+
+[node name="TEAM CARTON" parent="." unique_id=314875506 instance=ExtResource("4_0p5sp")]
+transform = Transform3D(1.9342263, 0, -9.418437, 0, 9.614998, 0, 9.418437, 0, 1.9342263, 22.454737, -15.162881, 54.8267)
+
+[node name="godot logo" parent="." unique_id=1297909394 instance=ExtResource("5_di8yu")]
+transform = Transform3D(2.01, 0, 0, 0, 2.01, 0, 0, 0, 2.01, 1.8353205, -3.1025066, -35.812706)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
