@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="The Old Memory"
-run/main_scene="uid://02eps4yc74qx"
+run/main_scene="uid://dlhbov8ddyv5c"
 config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/show_image=false
 config/icon="uid://dmgbd8rsigf80"
