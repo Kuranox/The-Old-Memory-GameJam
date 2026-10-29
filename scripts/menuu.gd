@@ -22,12 +22,10 @@ func get_mouse_world_pos(mouse:Vector2) -> void:
 	
 	var result = space.intersect_ray(params)
 	if result.is_empty() == false:
-		print(result)
 		var collider = result["collider"]
-		if collider.has_method("interact"):
+		if collider.has_method("interacts"):
 			collider.interacts()
-			print(collider.name, " | script: ", collider.get_script(), " | parent: ", collider.get_parent())
-			print("a interact ? ", collider.has_method("interact"))
+			print(collider, " has interact: ", collider.has_method("interacts"))
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
