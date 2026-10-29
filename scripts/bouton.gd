@@ -1,0 +1,32 @@
+extends Control
+@onready var play: Button = $VBoxContainer/Play
+@onready var play_2: Button = $VBoxContainer/Play2
+@onready var quitter: Button = $VBoxContainer/Quitter
+@onready var animation_player: AnimationPlayer = $"../AnimationPlayer"
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	play.disabled = true
+	quitter.disabled = true
+	play_2.disabled = true
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	await animation_player.animation_finished
+	play.disabled = false
+	quitter.disabled = false
+	play_2.disabled = false
+
+
+func _on_quitter_pressed() -> void:
+	get_tree().quit()
+
+
+func _on_play_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_play_2_pressed() -> void:
+	pass # Replace with function body.
