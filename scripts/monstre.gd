@@ -5,7 +5,7 @@ var player = null
 var course = false
 
 @onready var character_body_3d: CharacterBody3D = $"../CharacterBody3D"
-
+@onready var camera_3d: Camera3D = $Camera3D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 const SPEED = 5.5
@@ -37,8 +37,12 @@ func run() -> void:
 
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
-	character_body_3d.hp -= 100
+	jumpscare()
+	
+func jumpscare() -> void:
 	course = false
+	camera_3d.make_current()
 	animation_player.play("vraiscreamer")
 	await animation_player.animation_finished
+	character_body_3d.hp -= 100
 	get_tree().reload_current_scene()
