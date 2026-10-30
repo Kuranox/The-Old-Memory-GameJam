@@ -13,7 +13,6 @@
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
 [ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="12_8g4ke"]
 [ext_resource type="PackedScene" uid="uid://bvyclihydaxhg" path="res://Monstre animation.tscn" id="13_56gwk"]
-[ext_resource type="Script" uid="uid://bmfhhtdfx6nq2" path="res://scenes/audio.gd" id="14_ve5ok"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -410,6 +409,21 @@ tracks/0/keys = {
 "values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
 }
 
+[sub_resource type="Animation" id="Animation_ve5ok"]
+resource_name = "ferme"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.59460354, 0.59460354),
+"update": 0,
+"values": [Vector3(0, 1.5707964, 0), Vector3(0, 0, 0)]
+}
+
 [sub_resource type="Animation" id="Animation_yqkch"]
 resource_name = "lights in"
 length = 4.0099
@@ -675,6 +689,7 @@ _data = {
 &"RESET": SubResource("Animation_alqfr"),
 &"ascenseur": SubResource("Animation_hrcei"),
 &"end": SubResource("Animation_76toy"),
+&"ferme": SubResource("Animation_ve5ok"),
 &"lights in": SubResource("Animation_yqkch"),
 &"open": SubResource("Animation_6ep0u")
 }
@@ -1128,9 +1143,6 @@ size = Vector3(17.995234, 0.28112793, 1.8902938)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_o3sye"]
 size = Vector3(7.563438, 0.28112793, 9.831308)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_2r0jt"]
-size = Vector3(1, 1.8881836, 14.174438)
 
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
@@ -1661,18 +1673,7 @@ shape = SubResource("BoxShape3D_cqal4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165.4475, -1.0899135, 129.36552)
 shape = SubResource("BoxShape3D_o3sye")
 
-[node name="Area3D5" type="Area3D" parent="." unique_id=899956480]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.135635, -0.14893746, 88.92066)
-collision_layer = 0
-collision_mask = 8
-script = ExtResource("14_ve5ok")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D5" unique_id=764442158]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4440918, -0.84259033)
-shape = SubResource("BoxShape3D_2r0jt")
-
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D4" to="Area3D4" method="_on_body_entered"]
 [connection signal="timeout" from="Timer" to="Area3D4" method="_on_timer_timeout"]
-[connection signal="body_entered" from="Area3D5" to="Area3D5" method="_on_body_entered"]
