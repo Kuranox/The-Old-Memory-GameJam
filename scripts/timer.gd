@@ -4,6 +4,7 @@ extends Area3D
 @onready var animation_player: AnimationPlayer = $"../AnimationPlayer"
 @onready var monstre: CharacterBody3D = $"../Monstre"
 
+
 func _on_body_entered(body: Node3D) -> void:
 	timer.start()
 

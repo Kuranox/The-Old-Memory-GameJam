@@ -13,6 +13,7 @@
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
 [ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="12_8g4ke"]
 [ext_resource type="PackedScene" uid="uid://bvyclihydaxhg" path="res://Monstre animation.tscn" id="13_56gwk"]
+[ext_resource type="Script" uid="uid://bmfhhtdfx6nq2" path="res://scenes/audio.gd" id="14_ve5ok"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1128,6 +1129,9 @@ size = Vector3(17.995234, 0.28112793, 1.8902938)
 [sub_resource type="BoxShape3D" id="BoxShape3D_o3sye"]
 size = Vector3(7.563438, 0.28112793, 9.831308)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_2r0jt"]
+size = Vector3(1, 1.8881836, 14.174438)
+
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1925461580]
@@ -1657,7 +1661,16 @@ shape = SubResource("BoxShape3D_cqal4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165.4475, -1.0899135, 129.36552)
 shape = SubResource("BoxShape3D_o3sye")
 
+[node name="Area3D5" type="Area3D" parent="." unique_id=899956480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.135635, -0.14893746, 88.92066)
+script = ExtResource("14_ve5ok")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D5" unique_id=764442158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4440918, -0.84259033)
+shape = SubResource("BoxShape3D_2r0jt")
+
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D4" to="Area3D4" method="_on_body_entered"]
 [connection signal="timeout" from="Timer" to="Area3D4" method="_on_timer_timeout"]
+[connection signal="body_entered" from="Area3D5" to="Area3D5" method="_on_body_entered"]
