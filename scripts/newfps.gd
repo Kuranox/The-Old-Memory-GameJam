@@ -135,7 +135,8 @@ func _physics_process(delta: float) -> void:
 	
 	if hp == 0 or hp <= 0:
 		input_dir = Vector2.ZERO
-		Input.set_mouse_mode(Input.MOUSE_MODE_CONFINED)
+		camm = false
+		animation_player.play("camscreamer")
 
 
 	if Input.is_action_pressed("crouch") or ray_cast_3d.is_colliding() and is_on_floor():

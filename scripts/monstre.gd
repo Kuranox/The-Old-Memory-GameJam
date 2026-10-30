@@ -21,8 +21,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if course == true:
 		run()
-	else:
-		animation_player.play("idle")
+
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -39,3 +38,7 @@ func run() -> void:
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	character_body_3d.hp -= 100
+	course = false
+	animation_player.play("vraiscreamer")
+	await animation_player.animation_finished
+	get_tree().reload_current_scene()
