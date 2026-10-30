@@ -3333,8 +3333,8 @@ _data = {
 }
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bhunq"]
-radius = 1.9677734
-height = 9.560791
+radius = 1.4785156
+height = 7.4868774
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
 size = Vector3(5.604004, 10.117249, 6.182373)
@@ -3807,12 +3807,14 @@ libraries/ = SubResource("AnimationLibrary_p11uv")
 autoplay = &"idle"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=617661074]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.29639292, 4.418335, -0.4579718)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.16133523, 3.3813782, -0.4579718)
 shape = SubResource("CapsuleShape3D_bhunq")
 
 [node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1681511912]
 path_height_offset = 0.35
-simplify_path = true
+avoidance_enabled = true
+height = 15.31
+radius = 8.42
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1993139718]
 collision_layer = 0
@@ -3821,3 +3823,5 @@ collision_mask = 8
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1480405725]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13891602, 4.5586243, -0.43371582)
 shape = SubResource("BoxShape3D_bhunq")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

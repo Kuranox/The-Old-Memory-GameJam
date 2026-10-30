@@ -6,7 +6,7 @@ var course = false
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
-const SPEED = 4.0
+const SPEED = 3.0
 
 @export var player_path : NodePath
 @onready var timer: Timer = $"../Timer"

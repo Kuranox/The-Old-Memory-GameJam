@@ -38,11 +38,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9524517, 0, -1.9207387)
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=618259950]
 navigation_mesh = SubResource("NavigationMesh_bhunq")
 
-[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D" unique_id=167746720]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8018188, 0, -1.8834229)
-use_collision = true
-size = Vector3(23.478638, 1, 19.531006)
-
 [node name="Monstre" parent="." unique_id=1301747376 instance=ExtResource("2_0f4yc")]
 transform = Transform3D(0.315, 0, 0, 0, 0.315, 0, 0, 0, 0.315, 3.1808696, 0.5000504, -5.7297907)
 player_path = NodePath("../CharacterBody3D")
@@ -59,5 +54,15 @@ script = ExtResource("3_gp1pq")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=516577694]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24829102, 1.2894428, 0)
 shape = SubResource("BoxShape3D_bhunq")
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=865515893]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.430725, 2.573513, -1.8834229)
+use_collision = true
+size = Vector3(7.2285156, 4.1191406, 1)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=167746720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8018188, 0, -1.8834229)
+use_collision = true
+size = Vector3(23.478638, 1, 19.531006)
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
