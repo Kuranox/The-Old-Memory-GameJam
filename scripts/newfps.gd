@@ -30,6 +30,8 @@ var key_red = false
 var key_yellow = false
 
 
+
+
 #power
 var double_jump = false
 
@@ -69,6 +71,8 @@ const sensibility = 0.2
 
 const JUMP_VELOCITY = 4.0
 
+var camm = true
+
 var crouching_depth = -0.5
 
 var freelook_tilt_am = 8
@@ -80,14 +84,17 @@ func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func _input(event: InputEvent) -> void:
-	if event is InputEventMouseMotion:
-		if free_look == true:
-			nek.rotate_y(deg_to_rad(-event.relative.x * sensibility))
-			nek.rotation.y = clamp(nek.rotation.y,deg_to_rad(-130),deg_to_rad(130))
-		else:
-			rotate_y(deg_to_rad(-event.relative.x * sensibility))
-		head.rotate_x(deg_to_rad(-event.relative.y * sensibility))
-		head.rotation.x = clamp(head.rotation.x,deg_to_rad(-89),deg_to_rad(99))
+	if camm == true:
+		if event is InputEventMouseMotion:
+			if free_look == true:
+				nek.rotate_y(deg_to_rad(-event.relative.x * sensibility))
+				nek.rotation.y = clamp(nek.rotation.y,deg_to_rad(-130),deg_to_rad(130))
+			else:
+				rotate_y(deg_to_rad(-event.relative.x * sensibility))
+			head.rotate_x(deg_to_rad(-event.relative.y * sensibility))
+			head.rotation.x = clamp(head.rotation.x,deg_to_rad(-89),deg_to_rad(99))
+	else:
+		pass
 
 
 func _physics_process(delta: float) -> void:
@@ -99,9 +106,12 @@ func _physics_process(delta: float) -> void:
 	else:
 		labelui.hide()
 		
+		
 	
 	if hp == 0 or hp <= 0:
-		get_tree().reload_current_scene()
+		current_speed = 0
+		if current_speed >= 0:
+			current_speed = 0
 	else:
 		pass
 	
@@ -115,12 +125,18 @@ func _physics_process(delta: float) -> void:
 		if current_speed == sprinting_speed or current_speed >= sprinting_speed:
 			current_speed = sprinting
 	
+	
 	var input_dir := Input.get_vector("left", "right", "forward", "backward")
 	
 	if sliding:
 		input_dir != Vector2.ZERO
 		if sprinting == true:
 			sprinting = false
+	
+	if hp == 0 or hp <= 0:
+		input_dir = Vector2.ZERO
+		Input.set_mouse_mode(Input.MOUSE_MODE_CONFINED)
+
 
 	if Input.is_action_pressed("crouch") or ray_cast_3d.is_colliding() and is_on_floor():
 		standing_collision.disabled = true
@@ -254,5 +270,9 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = move_toward(velocity.x, 0, current_speed)
 		velocity.z = move_toward(velocity.z, 0, current_speed)
-
 	move_and_slide()
+
+func death() -> void:
+	current_speed = 0
+	if current_speed >= 0:
+		current_speed = 0
