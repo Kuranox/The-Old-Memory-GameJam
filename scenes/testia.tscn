@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bimre0kx8fmsx"]
+
+[ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="1_rnnp0"]
+[ext_resource type="PackedScene" uid="uid://bvyclihydaxhg" path="res://Monstre animation.tscn" id="2_0f4yc"]
+[ext_resource type="Script" uid="uid://b3sd0bo0oefqh" path="res://scenes/test.gd" id="3_gp1pq"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_rnnp0"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_0f4yc"]
+sky_material = SubResource("ProceduralSkyMaterial_rnnp0")
+
+[sub_resource type="Environment" id="Environment_gp1pq"]
+background_mode = 2
+sky = SubResource("Sky_0f4yc")
+glow_enabled = true
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_bhunq"]
+vertices = PackedVector3Array(-9.4375, 1, -11.148926, -9.4375, 1, 7.351074, 13.0625, 1, 7.351074, 13.0625, 1, -11.148926)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
+size = Vector3(16.29834, 1, 1)
+
+[node name="Node3D" type="Node3D" unique_id=1675171545]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1480264121]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1489544420]
+environment = SubResource("Environment_gp1pq")
+
+[node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("1_rnnp0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9524517, 0, -1.9207387)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=618259950]
+navigation_mesh = SubResource("NavigationMesh_bhunq")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D" unique_id=167746720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8018188, 0, -1.8834229)
+use_collision = true
+size = Vector3(23.478638, 1, 19.531006)
+
+[node name="Monstre" parent="." unique_id=1301747376 instance=ExtResource("2_0f4yc")]
+transform = Transform3D(0.315, 0, 0, 0, 0.315, 0, 0, 0, 0.315, 3.1808696, 0.5000504, -5.7297907)
+player_path = NodePath("../CharacterBody3D")
+
+[node name="Timer" type="Timer" parent="." unique_id=798315162]
+wait_time = 3.0
+one_shot = true
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1774404435]
+collision_layer = 3
+collision_mask = 15
+script = ExtResource("3_gp1pq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=516577694]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24829102, 1.2894428, 0)
+shape = SubResource("BoxShape3D_bhunq")
+
+[connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
