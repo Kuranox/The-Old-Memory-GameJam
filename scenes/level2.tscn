@@ -1083,26 +1083,35 @@ size = Vector3(1.623169, 2.638153, 1)
 size = Vector3(1.8349915, 2.6776047, 1)
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_bhunq"]
-vertices = PackedVector3Array(141.93246, -0.6955118, 89.57149, 143.93246, -0.6955118, 89.57149, 143.93246, -0.6955118, 72.82149, 141.93246, -0.6955118, 72.82149, 144.18246, -0.6955118, 91.82149, 141.68246, -0.6955118, 91.82149, 148.93246, -0.6955118, 99.32149, 137.18246, -0.6955118, 99.82149, 141.93246, -0.6955118, 108.32149, 148.93246, -0.6955118, 101.32149, 142.18246, -0.6955118, 110.32149, 144.93246, -0.6955118, 110.32149, 145.18246, -0.6955118, 108.32149, 160.68246, -0.6955118, 101.32149, 160.68246, -0.6955118, 99.32149, 148.68246, -0.6955118, 108.32149, 137.18246, -0.6955118, 101.32149, 137.18246, -0.6955118, 108.32149, 148.68246, -0.6955118, 91.82149, 137.18246, -0.6955118, 91.82149, 110.68246, -1.6955118, 101.07149, 110.68246, -1.6955118, 99.82149, 110.43246, -1.6955118, 99.32149, 99.93246, -1.6955118, 99.07149, 102.93246, -1.6955118, 101.82149, 110.43246, -1.6955118, 101.82149, 99.93246, -1.6955118, 103.32149, 102.68246, -1.6955118, 103.57149, 120.988014, -1.6955118, 101.16871, 123.93246, -0.6955118, 101.19649, 123.93246, -0.6955118, 99.82149, 120.988014, -1.6955118, 99.82149, 99.93246, -1.6955118, 121.07149, 102.68246, -1.6955118, 121.07149, 144.93246, -0.6955118, 124.82149, 142.18246, -0.6955118, 125.07149, 145.18246, -0.6955118, 126.57149, 142.18246, -0.6955118, 130.32149, 161.43246, -0.6955118, 130.57149, 161.43246, -0.6955118, 126.57149, 161.93246, -0.6955118, 130.82149, 169.68246, -0.6955118, 133.82149, 169.68246, -0.6955118, 124.82149, 161.93246, -0.6955118, 126.32149, 161.93246, -0.6955118, 133.82149, 161.93246, -0.6955118, 124.82149)
-polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(1, 4, 0), PackedInt32Array(0, 4, 5), PackedInt32Array(6, 9, 4), PackedInt32Array(4, 9, 5), PackedInt32Array(5, 9, 7), PackedInt32Array(7, 9, 8), PackedInt32Array(10, 8, 11), PackedInt32Array(11, 8, 12), PackedInt32Array(6, 14, 9), PackedInt32Array(9, 14, 13), PackedInt32Array(9, 15, 12), PackedInt32Array(8, 17, 16), PackedInt32Array(4, 18, 6), PackedInt32Array(7, 19, 5), PackedInt32Array(8, 16, 7), PackedInt32Array(9, 12, 8), PackedInt32Array(21, 20, 22), PackedInt32Array(22, 20, 25), PackedInt32Array(22, 25, 24), PackedInt32Array(22, 24, 23), PackedInt32Array(27, 26, 24), PackedInt32Array(24, 26, 23), PackedInt32Array(21, 31, 20), PackedInt32Array(20, 31, 28), PackedInt32Array(28, 31, 30), PackedInt32Array(28, 30, 29), PackedInt32Array(29, 30, 7), PackedInt32Array(29, 7, 16), PackedInt32Array(33, 32, 27), PackedInt32Array(27, 32, 26), PackedInt32Array(11, 34, 10), PackedInt32Array(10, 34, 35), PackedInt32Array(34, 36, 35), PackedInt32Array(35, 36, 37), PackedInt32Array(39, 38, 36), PackedInt32Array(36, 38, 37), PackedInt32Array(39, 43, 38), PackedInt32Array(38, 43, 40), PackedInt32Array(40, 43, 42), PackedInt32Array(40, 42, 41), PackedInt32Array(41, 44, 40), PackedInt32Array(43, 45, 42)]
+vertices = PackedVector3Array(141.93246, -0.6955118, 90.57149, 143.93246, -0.6955118, 90.57149, 143.93246, -0.6955118, 72.82149, 141.93246, -0.6955118, 72.82149, 142.43246, -0.6955118, 107.32149, 142.68246, -0.6955118, 109.57149, 144.18246, -0.6955118, 109.57149, 144.43246, -0.6955118, 107.32149, 148.93246, -0.6955118, 101.32149, 144.18246, -0.6955118, 92.82149, 141.68246, -0.6955118, 92.82149, 138.18246, -0.6955118, 100.32149, 148.93246, -0.6955118, 99.32149, 148.68246, -0.6955118, 107.32149, 138.43246, -0.6955118, 92.82149, 138.18246, -0.6955118, 99.82149, 148.68246, -0.6955118, 92.82149, 138.43246, -0.6955118, 107.32149, 160.68246, -0.6955118, 101.32149, 160.68246, -0.6955118, 99.32149, 102.68246, -1.6955118, 99.57149, 102.68246, -1.6955118, 99.07149, 99.93246, -1.6955118, 99.07149, 102.68246, -1.6955118, 100.82149, 99.93246, -1.6955118, 121.07149, 102.68246, -1.6955118, 121.07149, 132.68246, -0.6955118, 100.32149, 131.93246, -0.6955118, 99.82149, 110.68246, -1.6955118, 100.07149, 131.68246, -0.6955118, 101.07149, 132.43246, -0.6955118, 101.82149, 120.93246, -1.6955118, 100.82149, 120.93246, -1.6955118, 101.32149, 126.93246, -0.6955118, 101.32149, 124.532455, -0.6955118, 101.12149, 123.33246, -0.9455118, 101.32149, 130.18246, -0.6955118, 101.07149, 129.18246, -0.6955118, 101.82149, 120.93246, -1.6955118, 100.07149, 128.93246, -0.6955118, 100.57149, 129.93246, -0.6955118, 99.82149, 127.18246, -0.6955118, 100.57149, 124.68246, -0.6955118, 100.37149, 120.93246, -1.6955118, 99.57149, 124.7896, -0.6955118, 99.678635, 142.68246, -0.6955118, 130.32149, 144.18246, -0.6955118, 130.32149, 144.43246, -0.6955118, 129.57149, 144.18246, -0.6955118, 127.57149, 161.68246, -0.6955118, 129.57149, 161.68246, -0.6955118, 127.82149, 161.93246, -0.6955118, 124.82149, 161.93246, -0.6955118, 133.82149, 168.68246, -0.6955118, 133.82149, 168.68246, -0.6955118, 124.82149)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(5, 4, 6), PackedInt32Array(6, 4, 7), PackedInt32Array(8, 7, 4), PackedInt32Array(1, 9, 0), PackedInt32Array(0, 9, 10), PackedInt32Array(12, 8, 9), PackedInt32Array(9, 8, 10), PackedInt32Array(10, 8, 11), PackedInt32Array(11, 8, 4), PackedInt32Array(8, 13, 7), PackedInt32Array(15, 14, 11), PackedInt32Array(11, 14, 10), PackedInt32Array(9, 16, 12), PackedInt32Array(4, 17, 11), PackedInt32Array(12, 19, 8), PackedInt32Array(8, 19, 18), PackedInt32Array(22, 21, 20), PackedInt32Array(22, 20, 23), PackedInt32Array(25, 24, 23), PackedInt32Array(23, 24, 22), PackedInt32Array(11, 26, 15), PackedInt32Array(15, 26, 27), PackedInt32Array(23, 20, 28), PackedInt32Array(27, 26, 29), PackedInt32Array(29, 26, 30), PackedInt32Array(32, 31, 35), PackedInt32Array(35, 31, 34), PackedInt32Array(35, 34, 33), PackedInt32Array(29, 30, 36), PackedInt32Array(36, 30, 37), PackedInt32Array(38, 31, 28), PackedInt32Array(28, 31, 23), PackedInt32Array(40, 36, 39), PackedInt32Array(39, 36, 37), PackedInt32Array(41, 33, 42), PackedInt32Array(42, 33, 34), PackedInt32Array(42, 34, 31), PackedInt32Array(42, 31, 38), PackedInt32Array(39, 41, 40), PackedInt32Array(40, 41, 44), PackedInt32Array(44, 41, 42), PackedInt32Array(44, 42, 38), PackedInt32Array(44, 38, 43), PackedInt32Array(46, 45, 47), PackedInt32Array(47, 45, 48), PackedInt32Array(49, 47, 50), PackedInt32Array(50, 47, 48), PackedInt32Array(6, 48, 5), PackedInt32Array(5, 48, 45), PackedInt32Array(50, 51, 49), PackedInt32Array(49, 51, 52), PackedInt32Array(52, 51, 54), PackedInt32Array(52, 54, 53)]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1esiv"]
 size = Vector3(3.6564815, 0.28112793, 22.926132)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_63e4f"]
-size = Vector3(8.459448, 0.28112793, 3.1001415)
+size = Vector3(8.459448, 0.28112793, 1.3889556)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_56gwk"]
-size = Vector3(15.738363, 0.28112793, 2.056571)
+size = Vector3(15.738363, 0.28112793, 1.4400461)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ve5ok"]
 size = Vector3(4.1477866, 0.28112793, 2.5129051)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cleqw"]
-size = Vector3(13.600164, 0.28112793, 1.8536029)
+size = Vector3(3.0511642, 0.28112793, 2.262473)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_y6lc1"]
+size = Vector3(3.973336, 0.28112793, 1.620794)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ekhvm"]
+size = Vector3(3.973336, 0.28112793, 1.620794)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nflru"]
+size = Vector3(7.14597, 0.28112793, 1.2447746)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_wvb8j"]
-size = Vector3(12.312883, 0.28112793, 17.39012)
+size = Vector3(11.076364, 0.28112793, 15.32283)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_24ks5"]
 size = Vector3(12.424874, 0.28112793, 2.8348684)
@@ -1111,13 +1120,13 @@ size = Vector3(12.424874, 0.28112793, 2.8348684)
 size = Vector3(19.75626, 0.28112793, 2.8269422)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g8vcy"]
-size = Vector3(3.5638666, 0.28112793, 22.809566)
+size = Vector3(2.324542, 0.28112793, 22.809566)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_cqal4"]
-size = Vector3(17.995234, 0.28112793, 4.872143)
+size = Vector3(17.995234, 0.28112793, 2.6505308)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_o3sye"]
-size = Vector3(8.465011, 0.28112793, 9.831308)
+size = Vector3(7.563438, 0.28112793, 9.831308)
 
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
@@ -1375,6 +1384,8 @@ libraries/ = SubResource("AnimationLibrary_6ep0u")
 
 [node name="Area3D" type="Area3D" parent="." unique_id=2036637407]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.499212, 0.68135476, 87.42781)
+collision_layer = 0
+collision_mask = 8
 script = ExtResource("4_2k3dv")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1488409251]
@@ -1411,6 +1422,7 @@ mesh = SubResource("ArrayMesh_bo4dx")
 [node name="Area3D2" type="Area3D" parent="." unique_id=1749438361]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.4765, 0.6930256, 114.28812)
 collision_layer = 4
+collision_mask = 8
 script = ExtResource("6_yqkch")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=782981168]
@@ -1418,7 +1430,8 @@ shape = SubResource("SphereShape3D_bhunq")
 
 [node name="Area3D3" type="Area3D" parent="." unique_id=2094059101]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 170.4382, 0.36503989, 128.8609)
-collision_mask = 15
+collision_layer = 0
+collision_mask = 8
 script = ExtResource("7_bo4dx")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D3" unique_id=1187551371]
@@ -1427,7 +1440,8 @@ shape = SubResource("BoxShape3D_xa7n4")
 
 [node name="Area3D4" type="Area3D" parent="." unique_id=2069521067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 171.81339, 0.36503989, 128.8609)
-collision_mask = 15
+collision_layer = 0
+collision_mask = 8
 script = ExtResource("8_76toy")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D4" unique_id=1847876405]
@@ -1592,11 +1606,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101.2607, -2.1850846, 110.070
 shape = SubResource("BoxShape3D_1esiv")
 
 [node name="CollisionShape3D11" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=184240307]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.47176, -2.1850846, 100.55244)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.47176, -2.1850846, 100.179665)
 shape = SubResource("BoxShape3D_63e4f")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=879800127]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 113.283844, -2.1850846, 100.47284)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 113.283844, -2.1850846, 100.37646)
 shape = SubResource("BoxShape3D_56gwk")
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=1794064871]
@@ -1604,11 +1618,23 @@ transform = Transform3D(0.9219072, -0.38741076, 0, 0.38741076, 0.9219072, 0, 0, 
 shape = SubResource("BoxShape3D_ve5ok")
 
 [node name="CollisionShape3D4" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=371967254]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.15477, -1.0899135, 100.51305)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.88027, -1.0899135, 100.54712)
 shape = SubResource("BoxShape3D_cleqw")
 
+[node name="CollisionShape3D12" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=504243213]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.30283, -1.0899135, 100.22628)
+shape = SubResource("BoxShape3D_y6lc1")
+
+[node name="CollisionShape3D13" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=404339835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.7961, -1.0899135, 101.43134)
+shape = SubResource("BoxShape3D_ekhvm")
+
+[node name="CollisionShape3D14" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=187878419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.13383, -1.0899135, 100.11006)
+shape = SubResource("BoxShape3D_nflru")
+
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=1157389575]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.9658, -1.0899135, 100.0561)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.58406, -1.0899135, 99.99601)
 shape = SubResource("BoxShape3D_wvb8j")
 
 [node name="CollisionShape3D9" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=1733456777]
@@ -1620,15 +1646,15 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 143.
 shape = SubResource("BoxShape3D_s4es8")
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=882654262]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.5998, -1.0899135, 119.23001)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.461, -1.0899135, 119.23001)
 shape = SubResource("BoxShape3D_g8vcy")
 
 [node name="CollisionShape3D7" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=355725360]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.24194, -1.0899135, 128.60661)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.24194, -1.0899135, 128.66234)
 shape = SubResource("BoxShape3D_cqal4")
 
 [node name="CollisionShape3D8" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=2100631245]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165.89828, -1.0899135, 129.36552)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165.4475, -1.0899135, 129.36552)
 shape = SubResource("BoxShape3D_o3sye")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]

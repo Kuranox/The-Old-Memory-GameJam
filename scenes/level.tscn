@@ -96,7 +96,6 @@ transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, -0.7578083, 1.192
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_w7c3h")]
 transform = Transform3D(0.5547827, 0, -1.0471108, 0, 1.185, 0, 1.0471108, 0, 0.5547827, -15.799314, -0.08128321, 9.773574)
-collision_layer = 8
 
 [node name="Portes sérure" parent="." unique_id=231007691 instance=ExtResource("3_mx8sn")]
 transform = Transform3D(1.255, 0, 0, 0, 1.255, 0, 0, 0, 1.255, -4.2503724, 0.15249991, -22.984015)
@@ -118,6 +117,7 @@ transform = Transform3D(-2.9068074e-08, 0.665, -2.9068074e-08, 0, -2.9068074e-08
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1481580689]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.894284, -13.085594, -21.922094)
+collision_layer = 0
 collision_mask = 8
 script = ExtResource("8_b121j")
 
@@ -127,7 +127,8 @@ shape = SubResource("BoxShape3D_bhunq")
 
 [node name="Area3D2" type="Area3D" parent="." unique_id=1249508053]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5696073, 1.0726483, -3.6915858)
-collision_mask = 15
+collision_layer = 0
+collision_mask = 8
 script = ExtResource("9_8c41q")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D2" unique_id=1809709855]

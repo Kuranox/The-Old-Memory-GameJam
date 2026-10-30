@@ -4,9 +4,11 @@ var player = null
 
 var course = false
 
+@onready var character_body_3d: CharacterBody3D = $"../CharacterBody3D"
+
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
-const SPEED = 3.0
+const SPEED = 5.5
 
 @export var player_path : NodePath
 @onready var timer: Timer = $"../Timer"
@@ -36,4 +38,4 @@ func run() -> void:
 
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
-	pass # Replace with function body.
+	character_body_3d.hp -= 100
