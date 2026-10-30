@@ -12,6 +12,7 @@
 [ext_resource type="Resource" uid="uid://qhp2re86kufr" path="res://dialogue/enfance.dialogue" id="8_xa7n4"]
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
 [ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="12_8g4ke"]
+[ext_resource type="PackedScene" uid="uid://bvyclihydaxhg" path="res://Monstre animation.tscn" id="13_56gwk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1081,6 +1082,13 @@ size = Vector3(1.623169, 2.638153, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_bo4dx"]
 size = Vector3(1.8349915, 2.6776047, 1)
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_bhunq"]
+vertices = PackedVector3Array(95.61885, -1.5756485, 98.258316, 95.61885, -1.5756485, 115.508316, 105.61885, -1.5756485, 115.508316, 105.61885, -1.5756485, 98.258316)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1)]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1esiv"]
+size = Vector3(11.110687, 0.28112793, 18.265076)
+
 [node name="Node3D" type="Node3D" unique_id=374120120]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1925461580]
@@ -1538,6 +1546,19 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 104.506676, 2.4585612, 113.74
 
 [node name="AudioStreamPlayer3D8" type="AudioStreamPlayer3D" parent="." unique_id=1425523089]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 168.712, 2.4585612, 132.47571)
+
+[node name="Monstre" parent="." unique_id=1301747376 instance=ExtResource("13_56gwk")]
+transform = Transform3D(0.46, 0, 0, 0, 0.46, 0, 0, 0, 0.46, 102.25654, -2.1868212, 117.70538)
+player_path = NodePath("../CharacterBody3D")
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1783501977]
+navigation_mesh = SubResource("NavigationMesh_bhunq")
+
+[node name="StaticBody3D3" type="StaticBody3D" parent="NavigationRegion3D" unique_id=456601200]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="NavigationRegion3D/StaticBody3D3" unique_id=777589373]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 100.674194, -2.1850846, 106.890854)
+shape = SubResource("BoxShape3D_1esiv")
 
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]

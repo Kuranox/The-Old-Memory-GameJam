@@ -20,7 +20,7 @@ func _process(delta: float) -> void:
 	if course == true:
 		run()
 	else:
-		pass
+		animation_player.play("idle")
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
