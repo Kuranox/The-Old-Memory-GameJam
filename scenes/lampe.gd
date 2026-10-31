@@ -9,5 +9,6 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func interact() -> void:
+	character_body_3d.lampe = true
 	character_body_3d.lampee()
 	queue_free()
