@@ -3843,8 +3843,6 @@ path_height_offset = 0.35
 avoidance_enabled = true
 height = 15.31
 radius = 8.42
-debug_enabled = true
-debug_use_custom = true
 debug_path_custom_color = Color(0.77151453, 0, 0.28606752, 1)
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1993139718]
