@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://2n1xsyuymib4"]
+
+[ext_resource type="PackedScene" uid="uid://qk7eoosq7m6y" path="res://scenes/level2.tscn" id="1_gws3o"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_gws3o"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_1r7dk"]
+sky_material = SubResource("ProceduralSkyMaterial_gws3o")
+
+[sub_resource type="Environment" id="Environment_4qxuv"]
+background_mode = 2
+sky = SubResource("Sky_1r7dk")
+ambient_light_sky_contribution = 0.12
+glow_enabled = true
+
+[node name="Node3D" type="Node3D" unique_id=819038132]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=799831110]
+environment = SubResource("Environment_4qxuv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2092383976]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Node3D" parent="." unique_id=374120120 instance=ExtResource("1_gws3o")]

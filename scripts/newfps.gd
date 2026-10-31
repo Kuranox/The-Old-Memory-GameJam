@@ -84,6 +84,7 @@ var direction = Vector3.ZERO
 
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+	camera_3d.make_current()
 
 func _input(event: InputEvent) -> void:
 	if camm == true:
