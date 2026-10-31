@@ -67,6 +67,8 @@ var sprint_max = false
 
 var jump = true
 
+var lampe = false
+
 const sensibility = 0.2
 
 const JUMP_VELOCITY = 4.0
@@ -105,8 +107,8 @@ func _physics_process(delta: float) -> void:
 			target.interact()
 	else:
 		labelui.hide()
-		
-		
+
+	
 	
 	if hp == 0 or hp <= 0:
 		current_speed = 0
@@ -277,3 +279,10 @@ func death() -> void:
 	current_speed = 0
 	if current_speed >= 0:
 		current_speed = 0
+
+func lampee() -> void:
+	if lampe == true:
+		animation_player.play("lampe")
+		$"nek/Head/eyes/Camera3D/Lampe cristal".show()
+	else:
+		lampe = false

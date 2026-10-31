@@ -10,6 +10,9 @@
 [ext_resource type="Script" uid="uid://bltxej2o3l24v" path="res://scenes/static_body_3d_3.gd" id="7_rupth"]
 [ext_resource type="Script" uid="uid://d3qvex3mdfegm" path="res://scenes/levier2.gd" id="8_6qt4k"]
 [ext_resource type="Script" uid="uid://3koo418aqg8y" path="res://scenes/static_body_3d_5.gd" id="9_fh4ka"]
+[ext_resource type="Script" uid="uid://de3mxqu2fp1op" path="res://scenes/lampe.gd" id="12_bradm"]
+[ext_resource type="PackedScene" uid="uid://dapjc4fsqi3uw" path="res://assets/poster.glb" id="12_qewby"]
+[ext_resource type="PackedScene" uid="uid://cd3bw48lb5e63" path="res://scenes/lampe.tscn" id="13_bradm"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_yesqi"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -552,6 +555,9 @@ shadow_mesh = SubResource("ArrayMesh_nh2oc")
 [sub_resource type="BoxShape3D" id="BoxShape3D_riqys"]
 size = Vector3(1, 19.816193, 39.318848)
 
+[sub_resource type="SphereShape3D" id="SphereShape3D_riqys"]
+radius = 0.93246925
+
 [node name="Node3D" type="Node3D" unique_id=110328802]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1897516984]
@@ -567,7 +573,7 @@ shadow_enabled = true
 transform = Transform3D(-1.3331975e-08, 0, 0.30500004, 0, 0.30500004, 0, -0.30500004, 0, -1.3331975e-08, -10.309563, 0, -3.8058903)
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_qyetb")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -10.832308, -0.53092253, -4.556698)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -10.189401, -0.53092253, -4.556698)
 
 [node name="Cube_005" type="StaticBody3D" parent="." unique_id=797309323]
 transform = Transform3D(-1.223919e-08, 0, 1.3070002, 0, 2.066, 0, -0.28000003, 0, -5.713079e-08, -2.9954882, 1.2444134, 0.06401849)
@@ -899,3 +905,19 @@ spot_range = 13.08
 spot_attenuation = 0.8
 spot_angle = 52.5
 spot_angle_attenuation = 0.37892905
+
+[node name="poster" parent="." unique_id=973369305 instance=ExtResource("12_qewby")]
+transform = Transform3D(-3.934025e-09, 0, -0.09, 0, 0.09, 0, 0.09, 0, -3.934025e-09, -1.8778028, 0.8268566, -1.7761881)
+
+[node name="StaticBody3D6" type="StaticBody3D" parent="." unique_id=1914448697]
+transform = Transform3D(0.925, 0, 0, 0, 0.925, 0, 0, 0, 0.925, -9.328267, 0, 5.250809)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("12_bradm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D6" unique_id=1201756481]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0805063, 0.56576204, 0.8794093)
+shape = SubResource("SphereShape3D_riqys")
+
+[node name="Lampe cristal" parent="StaticBody3D6" unique_id=1258820206 instance=ExtResource("13_bradm")]
+transform = Transform3D(0.2507842, 0.19061027, -8.331839e-09, 0, -1.3769085e-08, -0.315, -0.19061027, 0.2507842, -1.09621245e-08, -2.2670736, 0.34291804, 1.0179529)
