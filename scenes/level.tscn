@@ -15,6 +15,7 @@
 [ext_resource type="Resource" uid="uid://dc2a5igolnkda" path="res://dialogue/b.dialogue" id="13_64w2a"]
 [ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="14_fpun6"]
 [ext_resource type="AudioStream" uid="uid://0qqc4cc0xfjg" path="res://freesound_community-neonlight_highpitch-7058.mp3" id="15_wc255"]
+[ext_resource type="AudioStream" uid="uid://cjahv7x3gnegf" path="res://assets/hospital.mp3" id="16_arp2o"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -419,6 +420,14 @@ transform = Transform3D(-0.39378643, -0.027167043, -0.5413818, -0.23444864, 0.61
 [node name="AudioStreamPlayer" type="AudioStreamPlayer3D" parent="." unique_id=2034931020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.12624, 0, 0)
 stream = ExtResource("15_wc255")
+autoplay = true
+emission_angle_enabled = true
+parameters/looping = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer3D" parent="." unique_id=1582128849]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.12624, 3.2444901, 0)
+stream = ExtResource("16_arp2o")
+volume_db = -7.477
 autoplay = true
 emission_angle_enabled = true
 parameters/looping = true

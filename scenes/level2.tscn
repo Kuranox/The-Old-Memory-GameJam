@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="3_4038r"]
 [ext_resource type="Script" uid="uid://fyucd7sj7eyw" path="res://scenes/area_3d.gd" id="4_2k3dv"]
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="5_alqfr"]
+[ext_resource type="Script" uid="uid://bj16ojw3ikjqx" path="res://scenes/musique.gd" id="5_wvb8j"]
 [ext_resource type="Script" uid="uid://cvtqnlgbr4wu5" path="res://scripts/animation.gd" id="6_yqkch"]
 [ext_resource type="Script" uid="uid://dqdo2tkjsletr" path="res://scenes/ascenseurr.gd" id="7_bo4dx"]
 [ext_resource type="Script" uid="uid://c5mlp6r4mts0r" path="res://addons/dialogue_manager/nodes/actionable/dialogue_actionable_3d.gd" id="7_hrcei"]
@@ -13,6 +14,8 @@
 [ext_resource type="Resource" uid="uid://gvtjfmxni5l3" path="res://dialogue/enfance t.dialogue" id="9_xa7n4"]
 [ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="12_8g4ke"]
 [ext_resource type="PackedScene" uid="uid://bvyclihydaxhg" path="res://Monstre animation.tscn" id="13_56gwk"]
+[ext_resource type="AudioStream" uid="uid://dfoee0xaffjyx" path="res://assets/course.mp3" id="14_ve5ok"]
+[ext_resource type="AudioStream" uid="uid://cpqs1cjoy41c" path="res://assets/jam_happy-_1_.mp3" id="15_cleqw"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -341,6 +344,18 @@ tracks/25/keys = {
 "update": 0,
 "values": [Color(0, 0, 0, 0)]
 }
+tracks/26/type = "value"
+tracks/26/imported = false
+tracks/26/enabled = true
+tracks/26/path = NodePath("AudioStreamPlayer:volume_db")
+tracks/26/interp = 1
+tracks/26/loop_wrap = true
+tracks/26/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
 
 [sub_resource type="Animation" id="Animation_hrcei"]
 resource_name = "ascenseur"
@@ -407,6 +422,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AudioStreamPlayer:volume_db")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, -80.0]
 }
 
 [sub_resource type="Animation" id="Animation_ve5ok"]
@@ -696,6 +723,9 @@ _data = {
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_bhunq"]
 size = Vector3(1, 1.9985352, 3.2329102)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ikw2v"]
+size = Vector3(1, 1.9985352, 15.749573)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tjom2"]
 resource_name = "Matériau.003"
@@ -1408,6 +1438,16 @@ script = ExtResource("4_2k3dv")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20729828, 0.3668784, -0.5177002)
 shape = SubResource("BoxShape3D_bhunq")
 
+[node name="Area3D5" type="Area3D" parent="." unique_id=680595234]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 71.17921, -1.0674007, 90.14823)
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("5_wvb8j")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D5" unique_id=368433543]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20729828, 0.3668784, -1.9862976)
+shape = SubResource("BoxShape3D_ikw2v")
+
 [node name="keys" parent="." unique_id=267170937 instance=ExtResource("5_alqfr")]
 transform = Transform3D(1, 0, 0, 0, 0.5863275, 0.8100741, 0, -0.8100741, 0.5863275, 37.027622, -1.5576494, 77.70604)
 
@@ -1551,7 +1591,6 @@ shape = SubResource("BoxShape3D_bo4dx")
 wait_time = 3.8
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1414710080]
-visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -1673,7 +1712,16 @@ shape = SubResource("BoxShape3D_cqal4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 165.4475, -1.0899135, 129.36552)
 shape = SubResource("BoxShape3D_o3sye")
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1489409779]
+stream = ExtResource("14_ve5ok")
+
+[node name="AudioStreamPlayer3D9" type="AudioStreamPlayer3D" parent="." unique_id=827651168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.077324, 7.8885913, 86.455086)
+stream = ExtResource("15_cleqw")
+volume_db = -4.486
+
 [connection signal="body_entered" from="Area3D" to="Area3D" method="_on_body_entered"]
+[connection signal="body_entered" from="Area3D5" to="Area3D5" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D3" to="Area3D3" method="_on_body_entered"]
 [connection signal="body_entered" from="Area3D4" to="Area3D4" method="_on_body_entered"]
 [connection signal="timeout" from="Timer" to="Area3D4" method="_on_timer_timeout"]
