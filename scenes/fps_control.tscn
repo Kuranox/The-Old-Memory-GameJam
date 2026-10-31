@@ -73,34 +73,6 @@ tracks/4/keys = {
 "values": [Vector3(0.3598845, -0.6382607, -0.3575456)]
 }
 
-[sub_resource type="Animation" id="Animation_knvyb"]
-resource_name = "camscreamer"
-length = 2.0
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Camera3D:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0.61130637, 0.6668797, 0.71264595, 0.7943714, 1.0264717, 1.0689689, 1.2095367, 1.3631805, 1.5462456, 1.621433, 1.7260416, 1.8502642, 2.75),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"update": 0,
-"values": [Vector3(0.5741513, 7.000064, -6.4300685), Vector3(0.59331167, 7.000064, -6.4293485), Vector3(0.59289074, 7.000064, -6.3863106), Vector3(0.41959536, 7.000064, -6.3869543), Vector3(0.43793854, 7.000064, -6.500902), Vector3(0.44129714, 7.000064, -6.6619763), Vector3(0.5193269, 6.9123607, -6.5169945), Vector3(0.3717878, 6.9211082, -6.6139545), Vector3(0.39850047, 7.3959513, -6.4261603), Vector3(0.56245816, 7.371224, -6.424674), Vector3(0.563542, 7.4794264, -6.422606), Vector3(0.5648291, 7.421272, -6.5420985), Vector3(0.5741513, 7.000064, -6.402364)]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Camera3D:rotation")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0.6864938, 0.77475727, 0.8859039, 1.0003195, 1.1703085, 1.1899226, 1.2781861, 1.3566425, 1.5102863, 1.6671993, 1.7554628),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"update": 0,
-"values": [Vector3(0.2268928, 2.9670596, 0), Vector3(0.07853982, 2.9670596, -0.061086524), Vector3(-0.02617994, 2.8797932, 0.13962634), Vector3(0.034906585, 2.7052603, -0.13962634), Vector3(-0.034906585, 2.83616, 0.09599311), Vector3(0.20071286, 3.0194197, 0.20071286), Vector3(0.06981317, 2.7227137, -0.27925268), Vector3(-0.05235988, 3.2375858, -0.05235988), Vector3(0.15707964, 3.0717795, 0.27052602), Vector3(-0.2617994, 2.7750735, 0.16580628), Vector3(0.008726646, 2.8710666, 0.31415927)]
-}
-
 [sub_resource type="Animation" id="Animation_byay5"]
 resource_name = "idle"
 length = 2.9000000000000004
@@ -158,23 +130,6 @@ tracks/1/keys = {
 "values": [Vector3(0.3598845, -0.6382607, -0.3575456), Vector3(0.3598845, -0.22099078, -0.3575456)]
 }
 
-[sub_resource type="Animation" id="Animation_nyjtn"]
-resource_name = "lampeidle"
-length = 2.0
-loop_mode = 2
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Camera3D/Lampe cristal:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 2),
-"transitions": PackedFloat32Array(3.4822013, 3.4822013),
-"update": 0,
-"values": [Vector3(0.36, -0.181, -0.358), Vector3(0.36, -0.226, -0.358)]
-}
-
 [sub_resource type="Animation" id="Animation_veg7n"]
 resource_name = "switch"
 tracks/0/type = "value"
@@ -193,10 +148,8 @@ tracks/0/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_1xrgl"]
 _data = {
 &"RESET": SubResource("Animation_1xrgl"),
-&"camscreamer": SubResource("Animation_knvyb"),
 &"idle": SubResource("Animation_byay5"),
 &"lampe": SubResource("Animation_5fqys"),
-&"lampeidle": SubResource("Animation_nyjtn"),
 &"switch": SubResource("Animation_veg7n")
 }
 
