@@ -1185,7 +1185,7 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_if4l3")]
-transform = Transform3D(-5.1579438e-08, 0, -1.18, 0, 1.18, 0, 1.18, 0, -5.1579438e-08, 101.38419, -0.597064, 107.23507)
+transform = Transform3D(-5.1579438e-08, 0, -1.18, 0, 1.18, 0, 1.18, 0, -5.1579438e-08, -9.11251, 25.692236, 86.36786)
 
 [node name="souvenir enfance enfanceblend" parent="." unique_id=1036456462 instance=ExtResource("1_d6fun")]
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, 0, 0, 109.523964)

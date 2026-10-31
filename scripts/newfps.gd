@@ -286,3 +286,7 @@ func lampee() -> void:
 		$"nek/Head/eyes/Camera3D/Lampe cristal".show()
 	else:
 		lampe = false
+
+
+func _on_timer_timeout() -> void:
+	pass # Replace with function body.
