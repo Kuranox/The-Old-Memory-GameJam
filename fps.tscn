@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://by6o1hr24iyl6"]
+
+[ext_resource type="Script" uid="uid://dd3afv5w2eaga" path="res://fps.gd" id="1_jftyh"]
+[ext_resource type="Texture2D" uid="uid://5lx6jp8uyy27" path="res://assets/pixil-frame-0 (2).png" id="2_pkv5w"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bhunq"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_bhunq"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=7866655]
+script = ExtResource("1_jftyh")
+player_sensibility = null
+jump_velocity = null
+auto_bhop = null
+walk_speed = null
+sprint_speed = null
+ground_accel = null
+ground_decel = null
+ground_friction = null
+air_cap = null
+air_accel = null
+air_move_speed = null
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=802909379]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_bhunq")
+
+[node name="WorldModel" type="Node3D" parent="." unique_id=200170139]
+unique_name_in_owner = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldModel" unique_id=1015382139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+mesh = SubResource("CapsuleMesh_bhunq")
+
+[node name="headOriginalPosition" type="Node3D" parent="." unique_id=2106386953]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.79, 0)
+
+[node name="head" type="Node3D" parent="headOriginalPosition" unique_id=1218344741]
+unique_name_in_owner = true
+
+[node name="CameraSmoothing" type="Node3D" parent="headOriginalPosition/head" unique_id=1493107869]
+unique_name_in_owner = true
+
+[node name="Camera3D" type="Camera3D" parent="headOriginalPosition/head/CameraSmoothing" unique_id=1204533234]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.19916451, 0)
+cull_mask = 1048573
+
+[node name="SeeCast" type="RayCast3D" parent="headOriginalPosition/head/CameraSmoothing/Camera3D" unique_id=425746869]
+target_position = Vector3(0, 0, -998.76)
+collision_mask = 4
+collide_with_areas = true
+
+[node name="StairsAheadRayCast3D" type="RayCast3D" parent="." unique_id=1248200413]
+unique_name_in_owner = true
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5287955, -0.96055603)
+target_position = Vector3(0, -0.55, 0)
+
+[node name="StairsBelowRayCast3D" type="RayCast3D" parent="." unique_id=1168118257]
+unique_name_in_owner = true
+target_position = Vector3(0, -0.75, 0)
+
+[node name="Label" type="Label" parent="." unique_id=662262002]
+offset_left = 39.0
+offset_top = 20.0
+offset_right = 79.0
+offset_bottom = 43.0
+
+[node name="Control" type="Control" parent="." unique_id=32761906]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="Control" unique_id=838982492]
+texture = ExtResource("2_pkv5w")
+
+[node name="Labelui" type="Label" parent="Control" unique_id=1702469723]
+visible = false
+layout_mode = 0
+offset_left = -56.0
+offset_top = 30.0
+offset_right = 57.0
+offset_bottom = 53.0
+text = "Intéragis avec E"
+
+[node name="Labelui2" type="Label" parent="Control" unique_id=206766250]
+visible = false
+layout_mode = 0
+offset_left = -99.0
+offset_top = 208.0
+offset_right = 79.0
+offset_bottom = 231.0
+text = "Accroupi toi avec \"Ctrl\""
