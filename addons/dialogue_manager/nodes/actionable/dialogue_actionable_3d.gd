@@ -1,5 +1,7 @@
 @tool
 
+
+
 @icon("uid://dppsuhlvbcbjc")
 
 ## A special [Area3D] node to hold information about starting dialogue.
@@ -16,6 +18,7 @@ signal actioned()
 ## signal is also emitted if the same resource is used for multiple [DialogueActionable2D] nodes in the tree.
 signal dialogue_ended()
 
+var on_dialogue = false
 
 ## The [DialogueResource] to use when starting dialogue.
 @export var dialogue_resource: DialogueResource = null:
@@ -50,10 +53,13 @@ func _ready() -> void:
 ## Action this [DialogueActionable3D]. If a [DialogueResource] and cue have been set on this node then
 ## it will start dialogue.
 func interact() -> void:
-	if is_instance_valid(dialogue_resource) and not dialogue_cue.is_empty():
-		dialogue_balloon = start_dialogue.call(dialogue_resource, dialogue_cue, [{ actionable = self }, owner])
-	actioned.emit()
-	
+	if on_dialogue == false:
+		if is_instance_valid(dialogue_resource) and not dialogue_cue.is_empty():
+			dialogue_balloon = start_dialogue.call(dialogue_resource, dialogue_cue, [{ actionable = self }, owner])
+		actioned.emit()
+		on_dialogue = true
+	else:
+		pass
 	
 	
 
@@ -80,6 +86,8 @@ static func get_nearest_actionable_to(target_position: Vector3) -> DialogueActio
 func _on_dialogue_ended(ending_dialogue_resource: DialogueResource) -> void:
 	if ending_dialogue_resource == dialogue_resource:
 		dialogue_ended.emit()
+		on_dialogue = false
+		
 
 
 #endregion

@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://02eps4yc74qx"]
 
 [ext_resource type="PackedScene" uid="uid://52ym1uxxau7h" path="res://scenes/début_scène_hospital__suiteblend_blend_sans_aire_de_jeux.tscn" id="1_2q6dc"]
-[ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="2_w7c3h"]
 [ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="3_mx8sn"]
 [ext_resource type="PackedScene" uid="uid://di8l7sfko38il" path="res://portegris.tscn" id="4_ppgk2"]
 [ext_resource type="PackedScene" uid="uid://brg1ii1drgg82" path="res://scenes/keys.tscn" id="5_ppgk2"]
@@ -16,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://bk6wdnwuaoe0f" path="res://assets/Enceinte.glb" id="14_fpun6"]
 [ext_resource type="AudioStream" uid="uid://0qqc4cc0xfjg" path="res://freesound_community-neonlight_highpitch-7058.mp3" id="15_wc255"]
 [ext_resource type="AudioStream" uid="uid://cjahv7x3gnegf" path="res://assets/hospital.mp3" id="16_arp2o"]
+[ext_resource type="PackedScene" uid="uid://by6o1hr24iyl6" path="res://fps.tscn" id="16_ux5qa"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_w7c3h"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -84,6 +84,9 @@ size = Vector3(0.52789307, 1.7802734, 1.1962891)
 
 [node name="Node3D" type="Node3D" unique_id=1704923300]
 
+[node name="CharacterBody3D" parent="." unique_id=7866655 instance=ExtResource("16_ux5qa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.061288, 0.50000083, -1.4240294)
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1526953448]
 environment = SubResource("Environment_mx8sn")
 
@@ -94,9 +97,6 @@ shadow_enabled = true
 
 [node name="Début scène hospital_ suiteblend_blend Sans aire de jeux" parent="." unique_id=1310920906 instance=ExtResource("1_2q6dc")]
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, -0.7578083, 1.1920929e-07, 0.47028446)
-
-[node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_w7c3h")]
-transform = Transform3D(0.5547827, 0, -1.0471108, 0, 1.185, 0, 1.0471108, 0, 0.5547827, -15.799314, -0.08128321, 9.773574)
 
 [node name="Portes sérure" parent="." unique_id=231007691 instance=ExtResource("3_mx8sn")]
 transform = Transform3D(1.255, 0, 0, 0, 1.255, 0, 0, 0, 1.255, -4.2503724, 0.15249991, -22.984015)
@@ -145,6 +145,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=990409268]

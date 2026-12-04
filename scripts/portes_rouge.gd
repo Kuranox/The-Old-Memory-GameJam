@@ -1,8 +1,9 @@
 extends Node3D
-@onready var character_body_3d: CharacterBody3D = $"../CharacterBody3D"
+
 @onready var audio_stream_player_3d: AudioStreamPlayer3D = $AudioStreamPlayer3D
 @onready var audio_stream_player_3d_2: AudioStreamPlayer3D = $AudioStreamPlayer3D2
 @onready var audio_stream_player_3d_3: AudioStreamPlayer3D = $AudioStreamPlayer3D3
+@onready var character_body_3d: CharacterBody3D = $"../CharacterBody3D"
 
 var open = false
 var close = true

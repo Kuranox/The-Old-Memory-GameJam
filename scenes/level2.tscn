@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://qk7eoosq7m6y"]
 
 [ext_resource type="PackedScene" uid="uid://d05dl0v78d5x7" path="res://scenes/souvenir_enfance_enfanceblend.tscn" id="1_d6fun"]
-[ext_resource type="PackedScene" uid="uid://cr0qghqlo2dr5" path="res://scenes/fps_control.tscn" id="2_if4l3"]
 [ext_resource type="PackedScene" uid="uid://clim6iaaoty8k" path="res://portes_rouge.tscn" id="3_4038r"]
 [ext_resource type="Script" uid="uid://fyucd7sj7eyw" path="res://scenes/area_3d.gd" id="4_2k3dv"]
 [ext_resource type="PackedScene" uid="uid://cfijrvwpalyj3" path="res://scenes/keysred.tscn" id="5_alqfr"]
@@ -16,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://bvyclihydaxhg" path="res://Monstre animation.tscn" id="13_56gwk"]
 [ext_resource type="AudioStream" uid="uid://dfoee0xaffjyx" path="res://assets/course.mp3" id="14_ve5ok"]
 [ext_resource type="AudioStream" uid="uid://cpqs1cjoy41c" path="res://assets/jam_happy-_1_.mp3" id="15_cleqw"]
+[ext_resource type="PackedScene" uid="uid://by6o1hr24iyl6" path="res://fps.tscn" id="16_wvb8j"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_if4l3"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -1177,14 +1177,14 @@ size = Vector3(7.563438, 0.28112793, 9.831308)
 [node name="Node3D" type="Node3D" unique_id=374120120]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 
+[node name="CharacterBody3D" parent="." unique_id=7866655 instance=ExtResource("16_wvb8j")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 14.566484, 0.1885159, 86.98909)
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1925461580]
 environment = SubResource("Environment_2k3dv")
 
 [node name="souvenir enfance enfanceblend" parent="." unique_id=1036456462 instance=ExtResource("1_d6fun")]
 transform = Transform3D(0.305, 0, 0, 0, 0.305, 0, 0, 0, 0.305, 0, 0, 109.523964)
-
-[node name="CharacterBody3D" parent="." unique_id=1445178525 instance=ExtResource("2_if4l3")]
-transform = Transform3D(-5.1579438e-08, 0, -1.18, 0, 1.18, 0, 1.18, 0, -5.1579438e-08, -9.11251, 25.692236, 86.36786)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1823789944]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
@@ -1597,6 +1597,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
 [node name="Enceinte" parent="." unique_id=532138534 instance=ExtResource("12_8g4ke")]
