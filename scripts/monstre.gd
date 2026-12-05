@@ -40,6 +40,7 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 	jumpscare()
 	
 func jumpscare() -> void:
+	$AudioStreamPlayer.play()
 	course = false
 	camera_3d.make_current()
 	animation_player.play("vraiscreamer")

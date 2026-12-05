@@ -2,6 +2,7 @@ extends CharacterBody3D
 
 @onready var seecast: RayCast3D = $headOriginalPosition/head/CameraSmoothing/Camera3D/SeeCast
 @onready var labelui: Label = $Control/Labelui
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 @export var player_sensibility : float = 0.006
 @export var jump_velocity := 6.0
@@ -22,6 +23,7 @@ const HEADBOB_MOVE_AMOUNT = 0.06
 const HEADBOB_FREQUENCY = 2.4
 var headbob_time := 0.0
 
+var lampe = false
 var key_blue = false
 var key_red = false
 var key_yellow = false
@@ -232,3 +234,10 @@ func _physics_process(delta: float) -> void:
 		_snap_down_to_stairs_check()
 		
 	_slide_camera_smooth_back_to_origin(delta)
+
+func lampee() -> void:
+	if lampe == true:
+		animation_player.play("lampe")
+		$"headOriginalPosition/head/CameraSmoothing/Camera3D/Lampe cristal".show()
+	else:
+		lampe = false

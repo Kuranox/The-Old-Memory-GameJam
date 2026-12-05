@@ -1,11 +1,73 @@
 [gd_scene format=3 uid="uid://by6o1hr24iyl6"]
 
 [ext_resource type="Script" uid="uid://dd3afv5w2eaga" path="res://fps.gd" id="1_jftyh"]
+[ext_resource type="PackedScene" uid="uid://cd3bw48lb5e63" path="res://scenes/lampe.tscn" id="2_o3rug"]
 [ext_resource type="Texture2D" uid="uid://5lx6jp8uyy27" path="res://assets/pixil-frame-0 (2).png" id="2_pkv5w"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_bhunq"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_bhunq"]
+
+[sub_resource type="Animation" id="Animation_o3rug"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("headOriginalPosition/head/CameraSmoothing/Camera3D/Lampe cristal:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.3598845, -0.6340611, -0.3575456)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("headOriginalPosition/head/CameraSmoothing/Camera3D/Lampe cristal:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1.3089972, -3.141592, 5.635239e-07)]
+}
+
+[sub_resource type="Animation" id="Animation_rxfc6"]
+resource_name = "lampe"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("headOriginalPosition/head/CameraSmoothing/Camera3D/Lampe cristal:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.18946466, 0.18946466),
+"update": 0,
+"values": [Vector3(0.3598845, -0.6340611, -0.3575456), Vector3(0.3598845, -0.2642318, -0.3575456)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("headOriginalPosition/head/CameraSmoothing/Camera3D/Lampe cristal:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.18946466, 0.18946466),
+"update": 0,
+"values": [Vector3(1.3089972, -3.141592, 5.635239e-07), Vector3(0.03696354, -3.1415925, -3.6907075e-08)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_o2afe"]
+_data = {
+&"RESET": SubResource("Animation_o3rug"),
+&"lampe": SubResource("Animation_rxfc6")
+}
 
 [node name="CharacterBody3D" type="CharacterBody3D" unique_id=7866655]
 collision_layer = 8
@@ -43,6 +105,10 @@ transform = Transform3D(1, 0, 0, 0, 0.8382475, -0.5452899, 0, 0.5452899, 0.83824
 target_position = Vector3(0, -1, -1.5)
 collision_mask = 4
 collide_with_areas = true
+
+[node name="Lampe cristal" parent="headOriginalPosition/head/CameraSmoothing/Camera3D" unique_id=1258820206 instance=ExtResource("2_o3rug")]
+transform = Transform3D(-0.085, -3.6478771e-09, -1.38120715e-08, 1.23973e-08, 0.021999596, -0.08210368, 7.098406e-09, -0.08210368, -0.021999596, 0.3598845, -0.6340611, -0.3575456)
+visible = false
 
 [node name="StairsAheadRayCast3D" type="RayCast3D" parent="." unique_id=1248200413]
 unique_name_in_owner = true
@@ -84,3 +150,6 @@ offset_top = 208.0
 offset_right = 79.0
 offset_bottom = 231.0
 text = "Accroupi toi avec \"Ctrl\""
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1677699324]
+libraries/ = SubResource("AnimationLibrary_o2afe")
