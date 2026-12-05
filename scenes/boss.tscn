@@ -8484,14 +8484,6 @@ mesh = SubResource("ArrayMesh_37q1v")
 transform = Transform3D(0.04011496, -0.07096354, -1.1955191e-09, -2.4293982e-09, 1.4480342e-16, -0.08151708, 0.07096354, 0.040114965, -2.1148783e-09, -11.1574135, -0.3740173, 4.138394)
 mesh = SubResource("ArrayMesh_hasgn")
 
-[node name="Cylindre_023" type="MeshInstance3D" parent="." unique_id=1283319024]
-transform = Transform3D(1.1246826e-09, 2.5510444e-10, -0.081517085, 0.081307895, 0.005836104, 1.1400609e-09, 0.005836102, -0.081307895, -1.7392962e-10, -7.8840833, -0.3740173, 2.7274678)
-mesh = SubResource("ArrayMesh_hasgn")
-
-[node name="Cylindre_024" type="MeshInstance3D" parent="." unique_id=1174023846]
-transform = Transform3D(1.1246826e-09, 2.5510444e-10, -0.081517085, 0.081307895, 0.005836104, 1.1400609e-09, 0.005836102, -0.081307895, -1.7392962e-10, -7.8840833, -0.3740173, 1.9537437)
-mesh = SubResource("ArrayMesh_hasgn")
-
 [node name="Cylindre_025" type="MeshInstance3D" parent="." unique_id=1905224278]
 transform = Transform3D(1.1246826e-09, 2.5510444e-10, -0.081517085, 0.081307895, 0.005836104, 1.1400609e-09, 0.005836102, -0.081307895, -1.7392962e-10, 6.858947, -0.3740173, 1.9537437)
 mesh = SubResource("ArrayMesh_hasgn")
@@ -8504,23 +8496,7 @@ mesh = SubResource("ArrayMesh_hasgn")
 transform = Transform3D(0.015176506, 0, 0.026191464, 0, 0.6228089, 0, -0.026191464, 0, 0.015176506, -12.598657, 0.4393642, 1.6524742)
 mesh = SubResource("ArrayMesh_drbss")
 
-[node name="Cylindre_028" type="MeshInstance3D" parent="." unique_id=36310876]
-transform = Transform3D(-0.0014128238, 0, 0.030237773, 0, 0.6228089, 0, -0.030237773, 0, -0.0014128238, -14.614775, 0.4393642, 3.3284345)
-mesh = SubResource("ArrayMesh_drbss")
-
-[node name="Cylindre_029" type="MeshInstance3D" parent="." unique_id=2018031584]
-transform = Transform3D(-0.0014128238, 0, 0.030237773, 0, 0.6228089, 0, -0.030237773, 0, -0.0014128238, -14.614775, 0.4393642, 2.9947233)
-mesh = SubResource("ArrayMesh_drbss")
-
-[node name="Cylindre_030" type="MeshInstance3D" parent="." unique_id=1341993251]
-transform = Transform3D(-0.0014128238, 0, 0.030237773, 0, 0.6228089, 0, -0.030237773, 0, -0.0014128238, -14.614775, 0.4393642, 2.5676773)
-mesh = SubResource("ArrayMesh_drbss")
-
 [node name="Cylindre_031" type="MeshInstance3D" parent="." unique_id=363050157]
-transform = Transform3D(-0.0014128238, 0, 0.030237773, 0, 0.6228089, 0, -0.030237773, 0, -0.0014128238, -14.614775, 0.4393642, 2.2299492)
-mesh = SubResource("ArrayMesh_drbss")
-
-[node name="Cylindre_032" type="MeshInstance3D" parent="." unique_id=559402397]
 transform = Transform3D(-0.0014128238, 0, 0.030237773, 0, 0.6228089, 0, -0.030237773, 0, -0.0014128238, -14.614775, 0.4393642, 2.2299492)
 mesh = SubResource("ArrayMesh_drbss")
 
@@ -8581,10 +8557,6 @@ shape = SubResource("BoxShape3D_g25uh")
 [node name="CollisionShape3D36" type="CollisionShape3D" parent="StaticBody3D" unique_id=735092525]
 transform = Transform3D(2.9802322e-08, 0, 1, 0, 1, 0, -1, 0, 2.9802322e-08, 0.09257209, 5.9147835, 18.564161)
 shape = SubResource("BoxShape3D_o4ffm")
-
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" unique_id=101831846]
-transform = Transform3D(-1, 0, -1.3909066e-08, 0, 1, 0, 1.3909066e-08, 0, -1, -7.6471176, 0.22045517, 3.0156546)
-shape = SubResource("BoxShape3D_riqys")
 
 [node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D" unique_id=257909762]
 transform = Transform3D(-2.9802322e-08, 0, -1, 0, 1, 0, 1, 0, -2.9802322e-08, -8.605519, 0.22045517, -0.26205182)

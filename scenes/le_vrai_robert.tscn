@@ -1,5 +1,7 @@
 [gd_scene format=4 uid="uid://d2ubv0oclivvm"]
 
+[ext_resource type="PackedScene" uid="uid://bra6b82krh3is" path="res://Monstre phase 2 marche.glb" id="1_07ipk"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_d7wse"]
 resource_name = "Material.002"
 cull_mode = 2
@@ -3854,5 +3856,8 @@ shape = SubResource("BoxShape3D_bhunq")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=80332035]
 transform = Transform3D(-0.9848077, 0.039062366, 0.16919771, 0, 0.97437006, -0.22495104, -0.1736483, -0.22153352, -0.9595672, 0.5741513, 7.000064, -6.4300685)
+
+[node name="Monstre phase 2 marche" parent="." unique_id=1291591555 instance=ExtResource("1_07ipk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.699466, 0, 7.79636)
 
 [connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

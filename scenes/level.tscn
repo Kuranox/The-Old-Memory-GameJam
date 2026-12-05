@@ -85,7 +85,7 @@ size = Vector3(0.52789307, 1.7802734, 1.1962891)
 [node name="Node3D" type="Node3D" unique_id=1704923300]
 
 [node name="CharacterBody3D" parent="." unique_id=7866655 instance=ExtResource("16_ux5qa")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.061288, 0.50000083, -1.4240294)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.7308035, 0.06648862, 8.961084)
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1526953448]
 environment = SubResource("Environment_mx8sn")

@@ -8519,7 +8519,7 @@ _data = {
 &"mixamo_com_010": SubResource("Animation_63kid")
 }
 
-[node name="Monstre phase final nous tue" type="Node3D" unique_id=755494079]
+[node name="Robert" type="Node3D" unique_id=755494079]
 transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 0, 0, 0)
 
 [node name="Armature" type="Node3D" parent="." unique_id=183337987]
