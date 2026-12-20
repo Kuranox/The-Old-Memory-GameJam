@@ -71,6 +71,7 @@ _data = {
 collision_layer = 8
 script = ExtResource("1_jftyh")
 jump_velocity = 4.5
+auto_bhop = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=802909379]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)

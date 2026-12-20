@@ -27,6 +27,7 @@ shadow_enabled = true
 
 [node name="Boss figth" parent="." unique_id=132656259 instance=ExtResource("1_h13tv")]
 transform = Transform3D(1.62, 0, 0, 0, 1.62, 0, 0, 0, 1.62, -0.10723984, 0, -1.493639)
+collision_mask = 9
 
 [node name="Timer" type="Timer" parent="." unique_id=1032841086]
 wait_time = 2.0

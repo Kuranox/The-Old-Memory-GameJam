@@ -15,7 +15,8 @@
 [ext_resource type="PackedScene" uid="uid://by6o1hr24iyl6" path="res://fps.tscn" id="13_got4s"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_yesqi"]
-sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+sky_top_color = Color(0.1318354, 0.16630939, 0.21223062, 1)
+sky_curve = 0.27990973
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
 [sub_resource type="Sky" id="Sky_qyetb"]
@@ -520,18 +521,6 @@ shadow_mesh = SubResource("ArrayMesh_sfufy")
 [sub_resource type="SphereShape3D" id="SphereShape3D_bhunq"]
 radius = 19.743248
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_bradm"]
-radius = 526.5135
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_got4s"]
-radius = 851.409
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_e40mx"]
-radius = 182.04825
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_6f8o3"]
-radius = 293.2797
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w7338"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_nh2oc"]
@@ -633,10 +622,6 @@ mesh = SubResource("ArrayMesh_24rhr")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.185913, 25.290821, -7.7454224)
 shape = SubResource("SphereShape3D_bhunq")
 
-[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" unique_id=812186435]
-transform = Transform3D(1.0679811e-07, 0, 0.99999875, 0, 0.9999995, 0, -0.99999875, 0, 1.0679811e-07, -20.433472, 12.360195, -299.58807)
-shape = SubResource("SphereShape3D_bradm")
-
 [node name="StaticBody3D3" type="StaticBody3D" parent="." unique_id=1196287489]
 transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, -68.95351, 1.3373396, 61.660336)
 collision_layer = 4
@@ -654,10 +639,6 @@ mesh = SubResource("ArrayMesh_24rhr")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D3" unique_id=1937092183]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.185913, 25.290821, -7.7454224)
 shape = SubResource("SphereShape3D_bhunq")
-
-[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D3" unique_id=856041401]
-transform = Transform3D(-1.9375452e-08, 0, -0.99999875, 0, 0.9999996, 0, 0.99999875, 0, -1.9375452e-08, -17.93811, 12.360195, -12.038086)
-shape = SubResource("SphereShape3D_got4s")
 
 [node name="StaticBody3D4" type="StaticBody3D" parent="." unique_id=1681035335]
 transform = Transform3D(-0.05, 0, -5.5879354e-09, 0, 0.049999997, 0, 5.5879354e-09, 0, -0.05, 55.97672, 3.7176452, 6.516826)
@@ -677,10 +658,6 @@ mesh = SubResource("ArrayMesh_24rhr")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.185913, 25.290821, -7.7454224)
 shape = SubResource("SphereShape3D_bhunq")
 
-[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D4" unique_id=432311568]
-transform = Transform3D(1.311341e-07, 0, 0.9999994, 0, 0.9999995, 0, -0.9999994, 0, 1.311341e-07, -31.49414, 13.323334, -12.903915)
-shape = SubResource("SphereShape3D_e40mx")
-
 [node name="StaticBody3D5" type="StaticBody3D" parent="." unique_id=2096990488]
 transform = Transform3D(-9.687733e-10, 0, -0.049999997, 0, 0.049999993, 0, 0.049999997, 0, -9.687733e-10, 40.300926, 3.2393527, -22.621569)
 collision_layer = 4
@@ -698,10 +675,6 @@ mesh = SubResource("ArrayMesh_24rhr")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D5" unique_id=1675806388]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19.185913, 25.290821, -7.7454224)
 shape = SubResource("SphereShape3D_bhunq")
-
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D5" unique_id=2007533163]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.474304, 14.681992, -11.810608)
-shape = SubResource("SphereShape3D_6f8o3")
 
 [node name="StaticBody3D2" type="StaticBody3D" parent="." unique_id=1421311607]
 transform = Transform3D(-1.3987644e-08, 0, 0.32, 0, 0.32, 0, -0.32, 0, -1.3987644e-08, -10.432625, 0, 75.55292)
@@ -1056,4 +1029,4 @@ shape = SubResource("SphereShape3D_riqys")
 transform = Transform3D(0.2507842, 0.19061027, -8.331839e-09, 0, -1.3769085e-08, -0.315, -0.19061027, 0.2507842, -1.09621245e-08, -2.2670736, 0.34291804, 1.0179529)
 
 [node name="CharacterBody3D" parent="." unique_id=7866655 instance=ExtResource("13_got4s")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.310487, 0.15249991, -3.0640101)
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -10.310487, 0.15249991, -3.0640101)
